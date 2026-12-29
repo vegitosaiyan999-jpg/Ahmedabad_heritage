@@ -1,0 +1,753 @@
+{
+  "landmarks": [
+    {
+      "slug": "jhulta-minara",
+      "name_en": "Jhulta Minara",
+      "name_gu": "ઝૂલતા મિનારા",
+      "alt_names_en": [
+        "Shaking Minarets"
+      ],
+      "alt_names_gu": [
+        "ઝૂલતા મિનારા"
+      ],
+      "category": "architecture",
+      "period_en": "15th century — Gujarat Sultanate period (exact date debated)",
+      "period_gu": "૧૫મી સદી — ગુજરાત સલ્તનત કાળ (ચોક્કસ તારીખ વિવાદિત)",
+      "short_intro_en": "The Jhulta Minara — the 'Shaking Minarets' — are two decorated minarets of a Sultanate-era mosque in Ahmedabad's Asarwa quarter, famous because a gentle push on one makes the other sway.",
+      "short_intro_gu": "ઝૂલતા મિનારા — 'કંપતા મિનારા' — અમદાવાદના આસરવા વિસ્તારની સલ્તનત કાળની મસ્જિદના બે સજાવટવાળા મિનારા છે, જે પ્રખ્યાત છે કે એકને હળવો ધકેલો તો બીજો ડોले છે.",
+      "long_description_en": "The Jhulta Minara, known in English as the Shaking Minarets, stands in the Asarwa quarter of old Ahmedabad. It is a modest but memorable fragment of the Gujarat Sultanate's architectural heritage: two tall, slender minarets connected by an arched passage, decorated with the horizontal banding and carved detail typical of fifteenth-century mosque architecture in western India. The minarets are famous for a gentle vibration that visitors can experience: when one minaret is pushed, the other can be seen to sway in the opposite direction, as if the two towers were in conversation. The phenomenon itself is well documented by visitors, but its physical explanation remains a matter of theory. Several proposals have been offered over the years — resonance between the towers, the flexibility of tall slender masonry, and the transfer of vibration through the connecting passage — yet no single explanation is universally accepted by engineers and historians. The mosque complex belongs to the Sultanate period, generally placed in the fifteenth century, although its exact construction date is debated. Like many heritage fragments of the historic city, it survives as a quiet witness to Ahmedabad's six centuries as a capital, and it reminds visitors that the city's Sultanate inheritance mixed monumentality with playful engineering curiosity.",
+      "long_description_gu": "ઝૂલતા મિનારા, જે અંગ્રેજીમાં 'શેકિંગ મિનારેટ્સ' તરીકે ઓળખાય છે, અમદાવાદના જૂના શહેરના આસરવા વિસ્તારમાં આવેલું છે. તે ગુજરાત સલ્તનતની વાस्तुકલાની વિરાસતનો એક નમ્ર પણ સ્મરણીય ટુકડો છે: એક ચાપવાળા માર્ગ દ્વારા જોડાયેલા બે ઊંચા, સરળ મિનારા, જે પશ્ચિમ ભારતની પંદરમી સદીની મસ્જિદ વાस्तुકલાની જેમ સજાવટી પટ્ટીઓ અને ત્રાણકામથી શોભે છે. મિનારા એક હળવા કંપન માટે પ્રખ્યાત છે જે મુલાકાતીઓ અનુભવી શકે છે: જ્યારે એક મિનારાને ધકેલવામાં આવે ત્યારે બીજો મિનારા વિરુદ્ધ દિશામાં ડોલેતો દેખાય છે, જાણે બે મીનારો વચ્ચે વાતચીત ચાલતી હોય. આ ઘટના પોતે મુલાકાતીઓ દ્વારા સરસ રીતે નોંધાઈ છે, પરંતુ તેની ભૌતિક સમજૂતી હજી સિદ્ધાંતનો વિષય છે. વર્ષો દરમિયાન અલગ અલગ સૂચનો મૂકવામાં આવ્યા છે — બંને મીનારો વચ્ચેનો અનુનાદ, ઊંચી સરળ ઈમારતની લચીલપણું, અને જોડાણ માર્ગ દ્વારા કંપનનું સ્થાનાંતર —yet કોઈ એક સમજૂતી એન્જિનિયરો અને ઇતિહાસકારો દ્વારા સર્વવિદિત સ્વીકારેલી નથી. મસ્જિદનો સમુદાય સલ્તનત કાળનો છે, સામાન્ય રીતે પંદરમી સદીમાં રાખવામાં આવે છે, જોકે તેની ચોક્કસ નિર્માણ તારીખ પર વિવાદ છે. ઐતિહાસિક શહેરના ઘણા ટુકડાઓ જેમ, તે શાંત રીતે અમદાવાદની ષড્ષ્ઠ સદીઓ રાજધાની હોવાનો સાક્ષી રહે છે, અને તે મુલાકાતીઓને યાદ દિવે છે કે શહેરની સલ્તનત વિરાસતમાં ભવ્યતા અને રમતિયાળ યંત્રશાસ્ત્રની જિજ્ઞાસુનો મિશ્રણ હતું.",
+      "architectural_highlights_en": [
+        "Two tall, slender minarets connected by an arched passage",
+        "Sultanate-era brick masonry with decorative horizontal bands",
+        "The famous vibration: pushing one minaret makes the other sway in the opposite direction",
+        "Slender proportions and carved detail typical of Gujarat Sultanate minarets",
+        "A quiet heritage fragment witnessing six centuries of the city's history"
+      ],
+      "architectural_highlights_gu": [
+        "એક ચાપવાળા માર્ગ દ્વારા જોડાયેલા બે ઊંચા, સરળ મિનારા",
+        "સજાવટી પટ્ટીઓવાળી સલ્તનત કાળની ઈમારત",
+        "પ્રખ્યાત કંપન: એક મિનારાને ધકેલો તો બીજો વિરુદ્ધ દિશામાં ડોले છે",
+        "ગુજરાત સલ્તનતના મિનારાની લાક્ષણિક સરળ માપ અને ત્રાણકામ",
+        "શહેરના ષড્ષ્ઠ સદીઓના ઇતિહાસનો સાક્ષી બનતો શાંત ઐતિહાસિક ટુકડો"
+      ],
+      "facts_en": [
+        "The name 'Jhulta Minara' means 'Shaking Minarets' in Gujarati — 'jhulta' means swinging or shaking.",
+        "The two minarets are connected by a passage or arch, and this connection is part of the structure's famous behaviour.",
+        "When one minaret is gently pushed, the other can be seen to sway in the opposite direction.",
+        "Several theories explain the shaking — resonance, structural flexibility and vibration transfer — but no single explanation is universally accepted.",
+        "The minarets belong to a mosque complex from the Gujarat Sultanate period (15th century); their exact construction date is debated."
+      ],
+      "facts_gu": [
+        "'ઝૂલતા મિનારા' નામ ગુજરાતીમાં 'કંપતા મિનારા' એવો અર્થ કરે છે — 'ઝૂલતા' એ ડોલતા કે કંપતા એવો અર્થ છે.",
+        "બંને મિનારા એક માર્ગ કે ચાપ દ્વારા જોડાયેલા છે, અને આ જોડાણ તેમની પ્રખ્યાત વર્તણૂકનો ભાગ છે.",
+        "જ્યારે એક મિનારાને હળવો ધકેલવામાં આવે છે ત્યારે બીજો મિનારા વિરુદ્ધ દિશામાં ડોલેતો દેખાય છે.",
+        "કંપન માટે ઘણી સિદ્ધાંતો છે — અનુનાદ, યાંત્રિક લચીલપણું અને કંપનનું સ્થાનાંતર — પરંતુ કોઈ એક સમજૂતી સર્વવિદિત સ્વીકારેલી નથી.",
+        "મિનારા ગુજરાત સલ્તનત કાળની (૧૫મી સદીની) મસ્જિદના સમુદાયના ભાગ છે; તેમની ચોક્કસ નિર્માણ તારીખ પર વિવાદ છે."
+      ],
+      "timeline": [
+        {
+          "year_en": "1411",
+          "year_gu": "૧૪૧૧",
+          "event_en": "Sultan Ahmed Shah I founds Ahmedabad and makes it the capital of the Gujarat Sultanate.",
+          "event_gu": "સુલ્તાન અહમદ શાહ I અમદાવાદની સ્થાપના કરે છે અને તેને ગુજરાત સલ્તનતની રાજધાની બનાવે છે."
+        },
+        {
+          "year_en": "15th century",
+          "year_gu": "૧૫મી સદી",
+          "event_en": "The mosque complex with the shaking minarets is built during the Sultanate period (exact date debated).",
+          "event_gu": "સલ્તનત કાળમાં કંપતા મિનારાવાળી મસ્જિદનો સમુદાય બંધાય છે (ચોક્કસ તારીખ વિવાદિત છે)."
+        },
+        {
+          "year_en": "2017",
+          "year_gu": "૨૦૧૭",
+          "event_en": "The Historic City of Ahmadabad is inscribed on the UNESCO World Heritage List.",
+          "event_gu": "અમદાવાદનું ઐતિહાસિક શહેર UNESCO વિશ્વધરોહર યાદીમાં સ્થાન મેળવે છે."
+        }
+      ],
+      "cultural_significance_en": "The Jhulta Minara is a small but vivid example of the engineering curiosity and craftsmanship of Ahmedabad's Sultanate period. It shows how the city's heritage mixed monumental architecture with playful, human-scale surprises, and it remains a favourite short visit for residents and visitors exploring the Asarwa side of the old city.",
+      "cultural_significance_gu": "ઝૂલતા મિનારા અમદાવાદના સલ્તનત કાળની યાંત્રિક જિજ્ઞાસુ અને કારિગરીની નાની પણ સ્પષ્ટ ઉદાહરણ છે. તે બતાવે છે કે કેમ શહેરની વિરાસતમાં ભવ્ય વાस्तुકલા સાથે રમતિયાળ, માનવ-માપના આશ્ચર્યનો સમન્વય હતો, અને તે આસરવા તરફના જૂના શહેરને અનુભવતા મુલાકાતીઓ અને નિવાસીઓ માટે આજે પણ એક પ્રિય ટૂંકી મુલાકાત છે.",
+      "etiquette_en": "This is a quiet heritage spot near religious buildings. Visit during daylight hours, dress modestly, keep voices low, and do not climb or touch the structure unnecessarily. Respect any local access restrictions and keep the area clean.",
+      "etiquette_gu": "આ ધાર્મિક ઈમારતોની નજીકનો શાંત ઐતિહાસિક સ્થળ છે. દિવસના સમયે મુલાકાત લો, સીદ્ધ પોશાક પહેરો, ઓછો બોલો, અને અનિવાર્ય હોય તો જ ઈમારત પર ચડો કે તેને સ્પર્શ કરો. સ્થાનિક પ્રવેશ મર્યાદાઓનો સન્માન કરો અને સ્થળને સ્વચ્છ રાખો.",
+      "visit_duration_min": null,
+      "narration_script_en": "Welcome to the Jhulta Minara — the Shaking Minarets of Ahmedabad. As you stand here before these two slender towers, you are looking at a quiet masterpiece of the Gujarat Sultanate period. The minarets are connected by an arched passage, and they are famous for a gentle vibration: push one, and watch the other sway in the opposite direction. Visitors have described this behaviour for generations, but engineers and historians still debate why it happens. Some point to resonance between the towers, others to the flexibility of tall slender masonry, or to vibration travelling through the connecting passage. No single answer is universally accepted — which makes the minarets as much a puzzle as a monument. Built sometime in the fifteenth century, they survive as a small but vivid reminder of Ahmedabad's six centuries as a capital, and of a heritage that mixed grand architecture with playful engineering curiosity.",
+      "narration_script_gu": "અમદાવાદના ઝૂલતા મિનારામાં આપનું સ્વાગત છે. આ બે સરળ મીનારાઓ સામે ઉભેલા ત્યારે, તમે ગુજરાત સલ્તનત કાળની એક શાંત કૃતિ જોઈ રહ્યા છો. મિનારાઓ એક ચાપવાળા માર્ગ દ્વારા જોડાયેલા છે, અને તેઓ એક હળવા કંપન માટે પ્રખ્યાત છે: એકને ધકેલો, અને બીજાને વિરુદ્ધ દિશામાં ડોલતા જુઓ. મુલાકાતીઓ પેઢી દર પેઢી આ વર્તણૂકનું વર્ણન કરતા આવ્યા છે, પરંતુ એન્જિનિયરો અને ઇતિહાસકારો હજી વિવાદ કરે છે કે તે કેમ થાય છે. કેટલાક બંને મીનારો વચ્ચેના અનુનાદ તરફ ધ્યાન દોરે છે, બીજા ઊંચી સરળ ઈમારતની લચીલપણું તરફ, અથવા જોડાણ માર્ગમાંથી પસાર થતા કંપન તરફ. કોઈ એક જવાબ સર્વવિદિત સ્વીકારેલો નથી — જેથી મિનારાઓ સ્મારક ઉપરાંત એક પहेली પણ છે. પંદરમી સદીમાં ક્યાંક બંધાયેલા આ મિનારાઓ અમદાવાદની ષড્ષ્ઠ સદીઓ રાજધાની હોવાનો અને ભવ્ય વાस्तુકલા સાથે રમતિયાળ યંત્રશાસ્ત્રની જિજ્ઞાસુના મિશ્રણનો નાનું પણ સ્પષ્ટ સ્મરણ રહે છે.",
+      "sources": [
+        "UNESCO World Heritage Centre — Historic City of Ahmadabad: https://whc.unesco.org/en/list/1551/",
+        "Ahmedabad Municipal Corporation Heritage Portal: https://heritage.ahmedabadcity.gov.in/",
+        "Gujarat Tourism: https://www.gujarattourism.com/"
+      ],
+      "image_caption_en": "The two decorated minarets of the Jhulta Minara, connected by an arched passage in Ahmedabad's Asarwa quarter.",
+      "image_caption_gu": "અમદાવાદના આસરવા વિસ્તારમાં ઝૂલતા મિનારાના બે સજાવટવાળા મિનારા, એક ચાપવાળા માર્ગ દ્વારા જોડાયેલા છે."
+    },
+    {
+      "slug": "rani-no-hajiro",
+      "name_en": "Rani no Hajiro",
+      "name_gu": "રાણીનો હજીરો",
+      "alt_names_en": [
+        "Rani no Haziro",
+        "Queen's Mausoleum"
+      ],
+      "alt_names_gu": [
+        "રાણીનો હજીરો",
+        "રણીનો હજીરો"
+      ],
+      "category": "religious",
+      "period_en": "15th century — Gujarat Sultanate period",
+      "period_gu": "૧૫મી સદી — ગુજરાત સલ્તનત કાળ",
+      "short_intro_en": "Rani no Hajiro — the Queen's Mausoleum — is a Sultanate-era tomb complex in old Ahmedabad, traditionally associated with the queens of Sultan Ahmed Shah I, the founder of the city.",
+      "short_intro_gu": "રાણીનો હજીરો — રાણીઓની સમાધિ — અમદાવાદના જૂના શહેરમાં સલ્તનત કાળનું એક સમાધિ-સમુદાય છે, જે પરંપરાગત રીતે શહેરના સ્થાપક સુલ્તાન અહમદ શાહ I ની રાણીઓ સાથે જોડાયેલું માનવામાં આવે છે.",
+      "long_description_en": "Rani no Hajiro, whose name means the Queen's chamber or mausoleum in Gujarati, is a modest tomb complex in the historic old city of Ahmedabad. It is traditionally associated with the queens (ranis) of Sultan Ahmed Shah I, who founded the city in 1411, although historians note that this identification is a traditional attribution rather than a firmly documented fact. The complex consists of a covered burial chamber set within a courtyard, built in the brick-and-stone masonry typical of the Gujarat Sultanate period. Its low, square form and simple ornamentation reflect the funerary architecture of the fifteenth century, a time when the young Sultanate was shaping a distinctive provincial style that blended Islamic monumentality with local craftsmanship. Like many royal and noble tombs of the period, the mausoleum speaks of the respect awarded to women of the ruling house and of the layered religious landscape of the historic city, where mosques, tombs, Hindu temples and Jain shrines stand close together. Today Rani no Hajiro survives as a quiet reminder of Ahmedabad's Sultanate origins and of the city's long tradition of shared sacred space. Visitors should treat it as a heritage and religious site: its burial chambers are places of memory, and modest dress and gentle behaviour are appreciated.",
+      "long_description_gu": "રાણીનો હજીરો, જેનું નામ ગુજરાતીમાં રાણીનું કોઠાર કે સમાધિ એવો અર્થ કરે છે, અમદાવાદના ઐતિહાસિક જૂના શહેરમાં આવેલું એક નમ્ર સમાધિ-સમુદાય છે. તે પરંપરાગત રીતે સુલ્તાન અહમદ શાહ I ની રાણીઓ (રાણીઓ) સાથે જોડાયેલું માનવામાં આવે છે, જેમણે ૧૪૧૧માં શહેરની સ્થાપના કરી હતી, જોકે ઇતિહાસકારો નોંધે છે કે આ ઓળખ એ પરંપરાગત આરોપ છે, સિદ્ધ દસ્તાવેજીકૃત તથ્ય નથી. સમુદાયમાં એક ઢંકાયેલી કબર-કોઠાર છે જે આંગણામાં ગોઠવેલું છે, ગુજરાત સલ્તનત કાળની ઈમારત જેવી ઈંટ-પથ્થરની ઈમારતથી બંધાયેલું છે. તેનું નીચું, ચોરસ સ્વરૂપ અને સરળ અલંકરણ પંદરમી સદીની અંતિમ વાस्तुકલાની પ્રતિબિંબিত કરે છે, તે સમયે જ્યારે જૂન સલ્તનત એક વિશિષ્ટ પ્રાંતિક શैલી આકાર રહી હતી જેમાં ઇસ્લામિક ભવ્યતા અને સ્થાનિક કારિગરીનું મિશ્રણ હતું. તે જમાનાના ઘણા રાજા અને મહંતની સમાધિઓ જેમ, આ સમાધિ રાજકીય ઘરાનાની સ્ત્રીઓને મળેલા સન્માન અને ઐતિહાસિક શહેરના સ્તરીય ધાર્મિક દૃશ્યની વાત કરે છે, જ્યાં મસ્જિદો, સમાધિઓ, હિંદુ મંદિરો અને જૈન મંદિરો એક બીજાની નજીકમાં ઉભા છે. આજે રાણીનો હજીરો અમદાવાદના સલ્તનત મૂળનો અને શહેરની લાંબી સાझી ધાર્મિક સ્થળ-વિભાજનની પરંપરાનો શાંત સ્મરણ રહે છે. મુલાકાતીઓએ તેને ઐતિહાસિક અને ધાર્મિક સ્થળ તરીકે જોઈને સન્માન કરવું જોઈએ: તેની કબર-કોઠારો સ્મૃતિના સ્થળો છે, અને સીદ્ધ પોશાક અને સौम્ય વર્તનની પ્રશંસા થાય છે.",
+      "architectural_highlights_en": [
+        "A covered burial chamber set within a courtyard",
+        "Brick-and-stone masonry typical of the Gujarat Sultanate period",
+        "Low, square funerary form with simple Sultanate-era ornamentation",
+        "Traditional association with the queens of Sultan Ahmed Shah I",
+        "Part of the old city's layered religious landscape of mosques, tombs and temples"
+      ],
+      "architectural_highlights_gu": [
+        "આંગણામાં ગોઠવેલી એક ઢંકાયેલી કબર-કોઠાર",
+        "ગુજરાત સલ્તનત કાળની ઈમારત જેવી ઈંટ-પથ્થરની ઈમારત",
+        "સરળ સલ્તનત કાળના અલંકણ સાથે નીચું, ચોરસ અંતિમ સ્વરૂપ",
+        "સુલ્તાન અહમદ શાહ I ની રાણીઓ સાથે પરંપરાગત સંબંધ",
+        "જૂના શહેરના સ્તરીય ધાર્મિક દૃશ્યનો ભાગ — મસ્જિદો, સમાધિઓ અને મંદિરો"
+      ],
+      "facts_en": [
+        "The name 'Rani no Hajiro' means the Queen's chamber or mausoleum in Gujarati.",
+        "It is traditionally associated with the queens of Sultan Ahmed Shah I, the founder of Ahmedabad in 1411.",
+        "The complex has a covered burial chamber set within a courtyard.",
+        "It was built in the brick-and-stone style typical of the fifteenth-century Gujarat Sultanate.",
+        "It stands within the old city's layered heritage of mosques, tombs, Hindu temples and Jain shrines."
+      ],
+      "facts_gu": [
+        "'રાણીનો હજીરો' નામ ગુજરાતીમાં રાણીનું કોઠાર કે સમાધિ એવો અર્થ કરે છે.",
+        "તે પરંપરાગત રીતે સુલ્તાન અહમદ શાહ I ની રાણીઓ સાથે જોડાયેલું માનવામાં આવે છે, જેમણે ૧૪૧૧માં અમદાવાદની સ્થાપના કરી.",
+        "સમુદાયમાં આંગણામાં ગોઠવેલી એક ઢંકાયેલી કબર-કોઠાર છે.",
+        "તે પંદરમી સદીની ગુજરાત સલ્તનતની ઈંટ-પથ્થર શैલીમાં બંધાયેલું છે.",
+        "તે જૂના શહેરના સ્તરીય ઐતિહાસિક વાતચીતમાં ઉભું છે — મસ્જિદો, સમાધિઓ, હિંદુ મંદિરો અને જૈન મંદિરો."
+      ],
+      "timeline": [
+        {
+          "year_en": "1411",
+          "year_gu": "૧૪૧૧",
+          "event_en": "Sultan Ahmed Shah I founds Ahmedabad as the capital of the Gujarat Sultanate.",
+          "event_gu": "સુલ્તાન અહમદ શાહ I ગુજરાત સલ્તનતની રાજધાની તરીકે અમદાવાદની સ્થાપના કરે છે."
+        },
+        {
+          "year_en": "15th century",
+          "year_gu": "૧૫મી સદી",
+          "event_en": "The mausoleum is built during the Sultanate period; traditional attribution links it to the founder's queens.",
+          "event_gu": "સલ્તનત કાળમાં સમાધિ બંધાય છે; પરંપરાગત ઓળખ તેને સ્થાપકની રાણીઓ સાથે જોડે છે."
+        },
+        {
+          "year_en": "2017",
+          "year_gu": "૨૦૧૭",
+          "event_en": "The Historic City of Ahmadabad is inscribed on the UNESCO World Heritage List.",
+          "event_gu": "અમદાવાદનું ઐતિહાસિક શહેર UNESCO વિશ્વધરોહર યાદીમાં સ્થાન મેળવે છે."
+        }
+      ],
+      "cultural_significance_en": "Rani no Hajiro reflects the funerary architecture of the Gujarat Sultanate and the respect awarded to royal women in the young city. Together with the mosques and tombs nearby, it shows how Ahmedabad's historic centre became a shared sacred landscape where different communities built and remembered together.",
+      "cultural_significance_gu": "રાણીનો હજીરો ગુજરાત સલ્તનતની અંતિમ વાस्तુકલા અને જૂન શહેરમાં રાજકીય સ્ત્રીઓને મળેલા સન્માનનું પ્રતિબિંબ છે. નજીકની મસ્જિદો અને સમાધિઓ સાથે મળીને, તે બતાવે છે કે કેમ અમદાવાદનો ઐતિહાસિક કેન્દ્ર એક સાझી ધાર્મિક દૃશ્ય બન્યું જ્યાં વિવિધ સમુદાયોએ એક સાથે બાંધકામ કર્યું અને સ્મરણ કર્યા.",
+      "etiquette_en": "Treat the mausoleum as a heritage and religious site: dress modestly, keep voices low, and respect any prayer or maintenance activity. Do not touch the burial chambers reverently, and follow local signs about access.",
+      "etiquette_gu": "સમાધિને ઐતિહાસિક અને ધાર્મિક સ્થળ તરીકે જુઓ: સીદ્ધ પોશાક પહેરો, ઓછો બોલો, અને કોઈ પ્રાર્થના કે સંરક્ષણ પ્રવૃત્તિનો સન્માન કરો. કબર-કોઠારોને શ્રદ્ધાપૂર્વક સ્પર્શ કરો નહીં, અને પ્રવેશ વિશે સ્થાનિક સૂચનોનું પાલન કરો.",
+      "visit_duration_min": null,
+      "narration_script_en": "Welcome to Rani no Hajiro — the Queen's Mausoleum of old Ahmedabad. As you stand in this quiet courtyard, you are before a tomb complex from the Gujarat Sultanate period. Tradition links it to the queens of Sultan Ahmed Shah I, who founded this city in 1411 — although historians remind us that this is a traditional attribution rather than a documented fact. The covered burial chamber, built in brick and stone, reflects the simple, dignified funerary architecture of the fifteenth century. Look around you: in this part of the historic city, mosques, tombs, Hindu temples and Jain shrines stand close together, a living example of the layered sacred landscape that UNESCO recognised when it inscribed the Historic City of Ahmadabad on the World Heritage List in 2017. Rani no Hajiro invites you to remember the women of the ruling house and the city's long tradition of shared sacred space. Please walk gently and keep your voice low, for this is a place of memory.",
+      "narration_script_gu": "અમદાવાદના જૂના શહેરના રાણીનો હજીરોમાં આપનું સ્વાગત છે. આ શાંત આંગણામાં ઉભેલા ત્યારે, તમે ગુજરાત સલ્તનત કાળના સમાધિ-સમુદાય સામે છો. પરંપરા તેને સુલ્તાન અહમદ શાહ I ની રાણીઓ સાથે જોડે છે, જેમણે ૧૪૧૧માં આ શહેરની સ્થાપના કરી — જોકે ઇતિહાસકારો યાદ દિવે છે કે આ પરંપરાગત ઓળખ છે, દસ્તાવેજીકૃત તથ્ય નથી. ઈંટ અને પથ્થરમાં બંધાયેલી ઢંકાયેલી કબર-કોઠાર પંદરમી સદીની સરળ, ગંભીર અંતિમ વાस्तુકલાની પ્રતિબિંબিত કરે છે. તમે આજુબાજુ જુઓ: ઐતિહાસિક શહેરના આ ભાગમાં, મસ્જિદો, સમાધિઓ, હિંદુ મંદિરો અને જૈન મંદિરો એક બીજાની નજીકમાં ઉભા છે, એક જીવંત ઉદાહરણ જેણે ૨૦૧૭માં UNESCO ને અમદાવાદના ઐતિહાસિક શહેરને વિશ્વધરોહર યાદીમાં સ્થાન આપવા પ્રેરિત કર્યા. રાણીનો હજીરો તમને રાજકીય ઘરાનાની સ્ત્રીઓ અને શહેરની સાझી ધાર્મિક સ્થળ-વિભાજનની લાંબી પરંપરા યાદ કરવા આમંત્રિત કરે છે. કૃપા કરીને ધીમે ચાલો અને ઓછો બોલો, કેમ કે આ સ્મૃતિનું સ્થળ છે.",
+      "sources": [
+        "UNESCO World Heritage Centre — Historic City of Ahmadabad: https://whc.unesco.org/en/list/1551/",
+        "Ahmedabad Municipal Corporation Heritage Portal: https://heritage.ahmedabadcity.gov.in/",
+        "Gujarat Tourism: https://www.gujarattourism.com/"
+      ],
+      "image_caption_en": "The courtyard and covered tombs of Rani no Hajiro, the Queen's Mausoleum in old Ahmedabad.",
+      "image_caption_gu": "અમદાવાદના જૂના શહેરમાં રાણીનો હજીરો, રાણીઓની સમાધિનો આંગણો અને ઢંકાયેલી સમાધિઓ."
+    },
+    {
+      "slug": "dada-harir-stepwell",
+      "name_en": "Dada Harir Stepwell",
+      "name_gu": "દાદા હરિરની વાવ",
+      "alt_names_en": [
+        "Bai Harir ni Vav",
+        "Dada Hari ni Vav"
+      ],
+      "alt_names_gu": [
+        "દાદા હરિરની વાવ",
+        "બાય હરિર ની વાવ"
+      ],
+      "category": "architecture",
+      "period_en": "1499 — Gujarat Sultanate period (reign of Sultan Mahmud Begada)",
+      "period_gu": "૧૪૯૯ — ગુજરાત સલ્તનત કાળ (સુલ્તાન મહમુદ બેગડાનો કાળ)",
+      "short_intro_en": "Dada Harir Stepwell is a beautifully proportioned Sultanate-era stepwell (vav) built in 1499, noted for its stone steps, pillars and cool, underground-like chambers.",
+      "short_intro_gu": "દાદા હરિરની વાવ ૧૪૯૯માં બંધાયેલી સલ્તનત કાળની એક સુંદર માપની વાવ (કુંવ) છે, જે તેના પથ્થરના ત્રાણ, સ્તંભો અને ઠંડા, ભૂમિગર્ભ જેવા કોઠારો માટે ઓળખાય છે.",
+      "long_description_en": "The Dada Harir Stepwell, also known as Bai Harir ni Vav, is one of the finest surviving stepwells of the Gujarat Sultanate. It was built in 1499 by Bai Harir — known locally as Dada Harir — a woman of the court associated with Sultan Mahmud Begada; some accounts describe her as his mother, though this family relationship is reported rather than firmly documented. A stepwell, or vav, is a distinctive piece of Indian hydraulic architecture: rather than a mere well, it is a stepped descent into the ground that harvests water, shelters travellers and creates a cool underground microclimate. The Dada Harir Stepwell descends through multiple storeys of stone steps, flanked by carved pillars, landings and verandas, so that the descent feels like an architectural journey rather than a simple draw of water. Its pillars carry the capitals and bracket motifs typical of late Sultanate Gujarat, and its stonework shows the confidence of a period when mosques, tombs, stepwells and tanks were all expressions of the same provincial style. Built at a time when Ahmedabad was already a mature capital, the stepwell speaks of the city's older water culture — public wells, tanks and stepwells that served communities long before modern piped supplies. Today it survives as a quiet, shaded monument to the craftsmanship and social imagination of fifteenth-century Gujarat. Visitors should admire its stonework without climbing on carved elements, and keep the site clean and quiet.",
+      "long_description_gu": "દાદા હરિરની વાવ, જે બાય હરિર ની વાવ તરીકે પણ ઓળખાય છે, ગુજરાત સલ્તનતની શ્રેષ્ઠ બચેલી વાવોમાંની એક છે. તે ૧૪૯૯માં બાય હરિર — સ્થાનિક રીતે દાદા હરિર તરીકે ઓળખાય છે — દ્વારા બંધાઈ હતી, એક દરબારની સ્ત્રી જે સુલ્તાન મહમુદ બેગડા સાથે જોડાયેલી હતી; કેટલાક વર્ણનો તેને તેની માતા તરીકે વર્ણવે છે, જોકે આ કુટુંબી સંબંધ રિપોર્ટ કરેલો છે, સિદ્ધ દસ્તાવેજીકૃત નથી. એક વાવ, અથવા કુંવ, ભારતીય જળ-વાस्तुકલાની એક વિશિષ્ટ રચના છે: તે ફક્ત એક કુંવ નથી, પરંતુ જમીનમાં ઉતરતા ત્રાણોની એક ધાપ છે જે પાણીની સંપાદન કરે છે, મુસાફરોને શરણ આપે છે અને ઠંડો ભૂમિગર્ભ સૂક્ષ્મજલવાવાતાવરણ સર્જે છે. દાદા હરિરની વાવ પથ્થરના ત્રાણોના ઘણા માળાંઓ ઉતરે છે, બંને બાજુ ત્રાણકામ સ્તંભો, ઉતરણા અને વરાંડા સાથે, જેથી ઉતરણું એક સાદા પાણી ખેંચવા કરતાં એક વાस्तुકલાની યાત્રા જેવું લાગે. તેના સ્તંભો ઉત્તર સલ્તનત ગુજરાતની લાક્ષણિક શિરોબિંદુ અને ચાપાકૃતિ ધરાવે છે, અને તેનું પથ્થરકામ તે કાળના આત્મવિશ્વાસ બતાવે છે જ્યારે મસ્જિદો, સમાધિઓ, વાવો અને તળાવો બધા જ એક જ પ્રાંતિક શैલીની અભિવ્યક્તિ હતા. અમદાવાદ પહેલેથી જ એક પરિપક્વ રાજધાની હોય તે સમયે બંધાયેલી આ વાવ શહેરની જૂની જળ સંસ્કૃતિની વાત કરે છે — જાહિર કુંવા, તળાવો અને વાવો જેમણે આધુનિક પైપ્ડ પુરવઠા પહેલાં સમુદાયોની સેવા કરી. આજે તે પંદરમી સદીની ગુજરાતની કારિગરી અને સામાજિક કલ્પનાનો શાંત, છાयाવાળો સ્મારક તરીકે બચ્યું છે. મુલાકાતીઓએ તેના પથ્થરકામની સરખામણી કરવી જોઈએ ત્રાણકામ તત્ત્વો પર ચડ્યા વગર, અને સ્થળને સ્વચ્છ અને શાંત રાખવું જોઈએ.",
+      "architectural_highlights_en": [
+        "A stepped descent through multiple storeys of stone steps",
+        "Carved pillars, landings and verandas flanking the descent",
+        "Cool, underground-like chambers typical of Sultanate stepwells",
+        "Late Sultanate capitals and bracket motifs in stone",
+        "Built in 1499, a mature expression of Gujarat Sultanate hydraulic architecture"
+      ],
+      "architectural_highlights_gu": [
+        "પથ્થરના ત્રાણોના ઘણા માળાંઓ ઉતરતી એક સીડી",
+        "ઉતરણાની બંને બાજુ ત્રાણકામ સ્તંભો, ઉતરણા અને વરાંડા",
+        "સલ્તનત કાળની વાવોની લાક્ષણિક ઠંડા, ભૂમિગર્ભ જેવા કોઠારો",
+        "પથ્થરમાં ઉત્તર સલ્તનતના શિરોબિંદુ અને ચાપાકૃતિ પ્રતીકો",
+        "૧૪૯૯માં બંધાયેલી, ગુજરાત સલ્તનતની જળ-વાस्तुકલાની એક પરિપક્વ અભિવ્યક્તિ"
+      ],
+      "facts_en": [
+        "The stepwell was built in 1499 during the Gujarat Sultanate.",
+        "It is named after Bai Harir, known locally as Dada Harir, a woman of the court associated with Sultan Mahmud Begada.",
+        "A vav (stepwell) is Indian hydraulic architecture: a stepped descent that harvests water and creates a cool microclimate.",
+        "The descent is flanked by carved pillars, landings and verandas across multiple storeys.",
+        "It reflects the public water culture of old Ahmedabad — wells, tanks and stepwells that served communities before modern piped supplies."
+      ],
+      "facts_gu": [
+        "વાવ ૧૪૯૯માં ગુજરાત સલ્તનત કાળમાં બંધાઈ હતી.",
+        "તે બાય હરિર નામથી ઓળખાય છે, સ્થાનિક રીતે દાદા હરિર તરીકે ઓળખાય છે, એક દરબારની સ્ત્રી જે સુલ્તાન મહમુદ બેગડા સાથે જોડાયેલી હતી.",
+        "એક વાવ (સીડીવાળી કુંવ) ભારતીય જળ-વાस्तુકલા છે: એક સીડી જે પાણીની સંપાદન કરે છે અને ઠંડુ સૂક્ષ્મજલવાવાતાવરણ સર્જે છે.",
+        "ઉતરણા ઘણા માળાંઓમાં ત્રાણકામ સ્તંભો, ઉતરણા અને વરાંડાથી ઘેરાયેલી છે.",
+        "તે જૂના અમદાવાદની જાહિર જળ સંસ્કૃતિનું પ્રતિબિંબ છે — કુંવા, તળાવો અને વાવો જેમણે આધુનિક પైપ્ડ પુરવઠા પહેલાં સમુદાયોની સેવા કરી."
+      ],
+      "timeline": [
+        {
+          "year_en": "1411",
+          "year_gu": "૧૪૧૧",
+          "event_en": "Ahmedabad is founded by Sultan Ahmed Shah I as the Sultanate capital.",
+          "event_gu": "સુલ્તાન અહમદ શાહ I અમદાવાદની સ્થાપના કરે છે સલ્તનત રાજધાની તરીકે."
+        },
+        {
+          "year_en": "1499",
+          "year_gu": "૧૪૯૯",
+          "event_en": "Bai Harir (Dada Harir) has the stepwell built during the reign of Sultan Mahmud Begada.",
+          "event_gu": "સુલ્તાન મહમુદ બેગડાના શાસન દરમિયાન બાય હરિર (દાદા હરિર) વાવ બંધાવે છે."
+        },
+        {
+          "year_en": "2017",
+          "year_gu": "૨૦૧૭",
+          "event_en": "The Historic City of Ahmadabad is inscribed on the UNESCO World Heritage List.",
+          "event_gu": "અમદાવાદનું ઐતિહાસિક શહેર UNESCO વિશ્વધરોહર યાદીમાં સ્થાન મેળવે છે."
+        }
+      ],
+      "cultural_significance_en": "The Dada Harir Stepwell represents the social and hydraulic imagination of the Gujarat Sultanate: water architecture designed not only for storage but for shade, gathering and cool retreat in a hot climate. Commissioned by a woman of the court, it also speaks of the role women played in shaping the city's built environment.",
+      "cultural_significance_gu": "દાદા હરિરની વાવ ગુજરાત સલ્તનતની સામાજિક અને જળ-કલ્પનાની પ્રતિનિધિત્વ કરે છે: જળ-વાस्तुકલા જે ફક્ત સંગ્રહ માટે નહીં, પરંતુ ગરમ હવામાનમાં છાया, જમાવટ અને ઠંડી શરણ માટે ડિઝાઈન કરેલી છે. દરબારની એક સ્ત્રી દ્વારા કરાવેલી આ વાવ શહેરની બિલ্ড પર્યાવરણને આકાર આપવામાં સ્ત્રીઓની ભૂમિકાની પણ વાત કરે છે.",
+      "etiquette_en": "Admire the stonework without climbing on carved elements. Keep the stepwell clean and quiet, visit during daylight hours, and respect any local access restrictions or maintenance work.",
+      "etiquette_gu": "ત્રાણકામ તત્ત્વો પર ચડ્યા વગર તેના પથ્થરકામની સરખામણી કરો. વાવને સ્વચ્છ અને શાંત રાખો, દિવસના સમયે મુલાકાત લો, અને સ્થાનિક પ્રવેશ મર્યાદાઓ કે સંરક્ષણ કામનો સન્માન કરો.",
+      "visit_duration_min": null,
+      "narration_script_en": "Welcome to the Dada Harir Stepwell — one of the finest surviving stepwells of the Gujarat Sultanate. As you look down the stepped descent, notice how the architecture leads you underground: storey after storey of stone steps, carved pillars and shaded landings, all designed to harvest water and create a cool microclimate in a hot climate. The stepwell was built in 1499 by Bai Harir, known locally as Dada Harir, a woman of the court associated with Sultan Mahmud Begada. Some accounts describe her as his mother, though this is reported rather than firmly documented. A stepwell — a vav — is distinctive Indian hydraulic architecture: not a mere well, but a journey into the earth that also served as a place of shade and gathering. Built when Ahmedabad was already a mature capital, it speaks of the city's older water culture, where public wells, tanks and stepwells served communities long before modern piped supplies. Please admire the stonework without climbing on the carved elements, and keep this quiet monument clean.",
+      "narration_script_gu": "દાદા હરિરની વાવમાં આપનું સ્વાગત છે — ગુજરાત સલ્તનતની શ્રેષ્ઠ બચેલી વાવોમાંની એક. જેમ તમે ઉતરતા ત્રાણો તરફ જુઓ છો, નોંધો કે કેમ વાस्तુકલાની તમને ભૂમિગર્ભ તરફ લઈ જાય છે: પથ્થરના ત્રાણોના માળાંઓ, ત્રાણકામ સ્તંભો અને છાयाવાળી ઉતરણા, બધું જ પાણીની સંપાદન અને ગરમ હવામાનમાં ઠંડુ સૂક્ષ્મજલવાવાતાવરણ સર્જવા માટે ડિઝાઈન કરેલું છે. વાવ ૧૪૯૯માં બાય હરિર દ્વારા બંધાઈ હતી, સ્થાનિક રીતે દાદા હરિર તરીકે ઓળખાય છે, એક દરબારની સ્ત્રી જે સુલ્તાન મહમુદ બેગડા સાથે જોડાયેલી હતી. કેટલાક વર્ણનો તેને તેની માતા તરીકે વર્ણવે છે, જોકે આ રિપોર્ટ કરેલું છે, સિદ્ધ દસ્તાવેજીકૃત નથી. એક વાવ — એક કુંવ — ભારતીય જળ-વાस्तુકલાની વિશિષ્ટતા છે: ફક્ત એક કુંવ નહીં, પરંતુ પૃથ્વીમાં એક યાત્રા જેણે છાया અને જમાવટના સ્થળ તરીકે પણ સેવા કરી. અમદાવાદ પહેલેથી જ એક પરિપક્વ રાજધાની હોય તે સમયે બંધાયેલી, તે શહેરની જૂની જળ સંસ્કૃતિની વાત કરે છે, જ્યાં જાહિર કુંવા, તળાવો અને વાવો આધુનિક પైપ્ડ પુરવઠા પહેલાં સમુદાયોની સેવા કરતા. કૃપા કરીને ત્રાણકામ તત્ત્વો પર ચડ્યા વગર પથ્થરકામની સરખામણી કરો, અને આ શાંત સ્મારકને સ્વચ્છ રાખો.",
+      "sources": [
+        "UNESCO World Heritage Centre — Historic City of Ahmadabad: https://whc.unesco.org/en/list/1551/",
+        "Ahmedabad Municipal Corporation Heritage Portal: https://heritage.ahmedabadcity.gov.in/",
+        "Gujarat Tourism: https://www.gujarattourism.com/"
+      ],
+      "image_caption_en": "The stone stepwell interior of Dada Harir Stepwell, with stepped descents and carved pillars.",
+      "image_caption_gu": "દાદા હરિરની વાવનો પથ્થર વાવ અંદરનો ભાગ, સીડી ઉતરણા અને ત્રાણકામ સ્તંભો સાથે."
+    },
+    {
+      "slug": "sarkhej-roza",
+      "name_en": "Sarkhej Roza",
+      "name_gu": "સરખેજ રોઝા",
+      "alt_names_en": [
+        "Sarkhej Roza Complex"
+      ],
+      "alt_names_gu": [
+        "સરખેજ રોઝા"
+      ],
+      "category": "religious",
+      "period_en": "15th century — Gujarat Sultanate period (Mahmudabad era)",
+      "period_gu": "૧૫મી સદી — ગુજરાત સલ્તનત કાળ (મહમુદાબાદ યુગ)",
+      "short_intro_en": "Sarkhej Roza is a serene 15th-century complex of tombs, a mosque and water works southwest of Ahmedabad's old city, celebrated as one of the finest examples of Indo-Islamic architecture in India.",
+      "short_intro_gu": "સરખેજ રોઝા અમદાવાદના જૂના શહેરના નૈઋત્યમાં ૧૫મી સદીનો એક શાંત સમુદાય છે — સમાધિઓ, મસ્જિદ અને જળ-કાર્યોનો — જે ભારતમાં ઇન્ડો-ઇસ્લામિક વાस्तुકલાનીના શ્રેષ્ઠ ઉદાહરણોમાંનું એક ગણાય છે.",
+      "long_description_en": "Sarkhej Roza is a group of monuments southwest of Ahmedabad's old city, named after the Sufi saint Shaikh Ahmed Khattu Ganj Bakhsh, whose dargah gives the complex its name. Developed chiefly under the Gujarat Sultanate — especially during the Mahmudabad period — the complex brings together tombs, a mosque, palace-like pavilions and water works in a serene setting beside a historic tank. The tomb of Sultan Mahmud Begada, one of the most important rulers of the Sultanate, lies within the complex, and the mosque and vaulted halls display the confident Indo-Islamic style that fifteenth-century Gujarat made its own. Look for the vaulted chambers with pointed arches, the carved brackets and banding, the slender columns, and the large water tank that cools the microclimate and reflects the buildings. The complex is often praised as a masterpiece of Indo-Islamic architecture, where Islamic monumentality met local craftsmanship: bracket motifs, column forms and spatial planning absorbed elements from the region's Hindu and Jain building traditions, exactly as UNESCO's description of the Historic City of Ahmadabad notes for the Sultanate period. Today Sarkhej Roza remains one of the city's most peaceful heritage walks: a place where history, water and quiet shade meet. Visitors should dress modestly, keep their voices low, and respect the sacred character of the site.",
+      "long_description_gu": "સરખેજ રોઝા અમદાવાદના જૂના શહેરના નૈઋત્યમાં સ્મારકોનો સમુદાય છે, જે સૂફી સંત શેખ અહમદ ખાટ્ઠુ ગંજ બખ્શ નામથી ઓળખાય છે, જેમના દરગાહથી સમુદાયને તે નામ મળ્યું. મુખ્યત્વે ગુજરાત સલ્તનત હેઠળ — ખાસ કરીને મહમુદાબાદ યુગ દરમિયાન — વિકસિત થયેલો સમુદાય સમાધિઓ, મસ્જિદ, મહલ જેવા પેવિલિયન અને જળ-કાર્યોને એક શાંત સ્થળે ભેગો કરે છે, ઐતિહાસિક તળાવની બાજુમાં. સુલ્તાન મહમુદ બેગડાની સમાધિ, સલ્તનતના સૌથી મહત્વના શાસકોમાંનો એક, સમુદાયમાં આવેલી છે, અને મસ્જિદ અને ગુંબજીય હોલ પંદરમી સદીની ગુજરાતે પોતાની બનાવેલી આત્મવિશ્વાસપૂર્ણ ઇન્ડો-ઇસ્લામિક શैલી પ્રદર્શિત કરે છે. ત્રાણકામ ચાપો, ત્રાણકામ બ્રેકેટ અને પટ્ટીઓ, સરળ સ્તંભો, અને મોટું જળ-તળાવ શોધો જે સૂક્ષ્મજલવાવાતાવરણને ઠંડું કરે છે અને ઈમારતોનું પ્રતિબિંબ લે છે. સમુદાયને ઘણી વાર ઇન્ડો-ઇસ્લામિક વાस्तુકલાનીની માસ્ટરપીસ તરીકે પ્રશંસા કરવામાં આવે છે, જ્યાં ઇસ્લામિક ભવ્યતા સ્થાનિક કારિગરીને મળી: બ્રેકેટ પ્રતીકો, સ્તંભ સ્વરૂપો અને સ્થળ-યોજનાએ પ્રાંતની હિંદુ અને જૈન ઈમારત પરંપરાઓના તત્ત્વો શોષી લીધા, જેમ કે UNESCO ના અમદાવાદના ઐતિહાસિક શહેરના વર્ણનમાં સલ્તનત કાળ માટે નોંધાયું છે. આજે સરખેજ રોઝા શહેરના શાંત ઐતિહાસિક વોકોમાંનો એક રહે છે: એક સ્થળ જ્યાં ઇતિહાસ, પાણી અને શાંત છાया મળે છે. મુલાકાતીઓએ સીદ્ધ પોશાક પહેરવો જોઈએ, ઓછો બોલવો જોઈએ, અને સ્થળના પવિત્ર સ્વરૂપનો સન્માન કરવો જોઈએ.",
+      "architectural_highlights_en": [
+        "Tombs, a mosque and palace-like pavilions grouped around water works",
+        "Vaulted chambers with pointed arches and carved brackets",
+        "The tomb of Sultan Mahmud Begada within the complex",
+        "A large historic water tank that cools the setting",
+        "Indo-Islamic fusion of Islamic monumentality with local Hindu and Jain craftsmanship"
+      ],
+      "architectural_highlights_gu": [
+        "જળ-કાર્યોની આસપાસ ગોઠવેલી સમાધિઓ, મસ્જિદ અને મહલ જેવા પેવિલિયન",
+        "ત્રાણકામ બ્રેકેટ સાથે ત્રાણકામ ચાપવાળા ગુંબજીય કોઠારો",
+        "સમુદાયમાં સુલ્તાન મહમુદ બેગડાની સમાધિ",
+        "એક મોટું ઐતિહાસિક જળ-તળાવ જે સ્થળને ઠંડું કરે છે",
+        "ઇસ્લામિક ભવ્યતા અને સ્થાનિક હિંદુ અને જૈન કારિગરીનો ઇન્ડો-ઇસ્લામિક સમન્વય"
+      ],
+      "facts_en": [
+        "The complex is named after the Sufi saint Shaikh Ahmed Khattu Ganj Bakhsh, whose dargah is at the site.",
+        "It developed chiefly under the Gujarat Sultanate, especially during the Mahmudabad period.",
+        "The tomb of Sultan Mahmud Begada lies within the complex.",
+        "It is often praised as a masterpiece of Indo-Islamic architecture, blending Islamic monumentality with local craftsmanship.",
+        "A large historic water tank forms a central, cooling element of the setting."
+      ],
+      "facts_gu": [
+        "સમુદાયનું નામ સૂફી સંત શેખ અહમદ ખાટ્ઠુ ગંજ બખ્શ નામથી ઓળખાય છે, જેમનો દરગાહ સ્થળે છે.",
+        "તે મુખ્યત્વે ગુજરાત સલ્તનત હેઠળ વિકસ્યો, ખાસ કરીને મહમુદાબાદ યુગ દરમિયાન.",
+        "સુલ્તાન મહમુદ બેગડાની સમાધિ સમુદાયમાં આવેલી છે.",
+        "તેને ઘણી વાર ઇન્ડો-ઇસ્લામિક વાस्तુકલાનીની માસ્ટરપીસ તરીકે પ્રશંસા કરવામાં આવે છે, ઇસ્લામિક ભવ્યતા અને સ્થાનિક કારિગરીના સમન્વયને ભેગો કરે છે.",
+        "એક મોટું ઐતિહાસિક જળ-તળાવ સ્થળના કેન્દ્રમાં, ઠંડક આપતું તત્ત્વ છે."
+      ],
+      "timeline": [
+        {
+          "year_en": "15th century",
+          "year_gu": "૧૫મી સદી",
+          "event_en": "The complex develops under the Gujarat Sultanate, especially the Mahmudabad period; Sultan Mahmud Begada's tomb is built within it.",
+          "event_gu": "ગુજરાત સલ્તનત હેઠળ, ખાસ કરીને મહમુદાબાદ યુગમાં સમુદાય વિકસે છે; સુલ્તાન મહમુદ બેગડાની સમાધિ તેમાં બંધાય છે."
+        },
+        {
+          "year_en": "1411",
+          "year_gu": "૧૪૧૧",
+          "event_en": "Ahmedabad is founded by Sultan Ahmed Shah I, beginning the city's six centuries as a capital.",
+          "event_gu": "સુલ્તાન અહમદ શાહ I અમદાવાદની સ્થાપના કરે છે, શહેરની ષড્ષ્ઠ સદીઓ રાજધાની તરીકેની શરૂઆત થાય છે."
+        },
+        {
+          "year_en": "2017",
+          "year_gu": "૨૦૧૭",
+          "event_en": "The Historic City of Ahmadabad is inscribed on the UNESCO World Heritage List.",
+          "event_gu": "અમદાવાદનું ઐતિહાસિક શહેર UNESCO વિશ્વધરોહર યાદીમાં સ્થાન મેળવે છે."
+        }
+      ],
+      "cultural_significance_en": "Sarkhej Roza is one of the most celebrated expressions of the Gujarat Sultanate's Indo-Islamic architecture, where monumentality met local craft. Its grouping of tombs, mosque and water works around a tank also reflects the Sultanate ideal of a contemplative, shaded landscape — a place for memory, prayer and retreat — that continues to shape how visitors experience the historic city.",
+      "cultural_significance_gu": "સરખેજ રોઝા ગુજરાત સલ્તનતની ઇન્ડો-ઇસ્લામિક વાस्तુકલાનીની સૌથી પ્રખ્યાત અભિવ્યક્તિઓમાંની એક છે, જ્યાં ભવ્યતા સ્થાનિક કારિગરીને મળી. સમાધિઓ, મસ્જિદ અને જળ-કાર્યોની તળાવની આસપાસ ગોઠવણી સલ્તનતના ચિંતનમય, છાयाવાળા દૃશ્યના આદર્શનું પણ પ્રતિબિંબ છે — સ્મરણ, પ્રાર્થના અને શરણ માટેનું સ્થળ — જે મુલાકાતીઓ ઐતિહાસિક શહેરને કેમ અનુભવે છે તેને આજે પણ આકાર આપે છે.",
+      "etiquette_en": "Sarkhej Roza is a sacred heritage complex. Dress modestly, remove shoes where required, keep your voice low, and respect prayer and maintenance activity. The tank and pathways are peaceful spaces — enjoy them quietly.",
+      "etiquette_gu": "સરખેજ રોઝા એક પવિત્ર ઐતિહાસિક સમુદાય છે. સીદ્ધ પોશાક પહેરો, જ્યાં જરૂરી હોય ત્યાં બૂટ ઉતારો, ઓછો બોલો, અને પ્રાર્થના કે સંરક્ષણ પ્રવૃત્તિનો સન્માન કરો. તળાવ અને રસ્તા શાંત જગ્યાઓ છે — તેમનો શાંતિથી આનંદ લો.",
+      "visit_duration_min": null,
+      "narration_script_en": "Welcome to Sarkhej Roza, one of the most celebrated heritage complexes of Ahmedabad. As you walk among these tombs, mosque and pavilions, you are inside a fifteenth-century vision of Indo-Islamic architecture at its most serene. The complex is named after the Sufi saint Shaikh Ahmed Khattu Ganj Bakhsh, whose dargah stands here, and it developed chiefly under the Gujarat Sultanate — especially during the Mahmudabad period. Within it lies the tomb of Sultan Mahmud Begada, one of the Sultanate's greatest rulers. Look for the vaulted chambers with pointed arches, the carved brackets and banding, the slender columns, and the large historic water tank that cools the setting and reflects the buildings. The architecture is a masterpiece of fusion: Islamic monumentality meeting local Hindu and Jain craftsmanship, exactly as UNESCO noted when it inscribed the Historic City of Ahmadabad on the World Heritage List in 2017. This is a sacred place — please dress modestly, keep your voice low, and enjoy the quiet shade and water as visitors have for centuries.",
+      "narration_script_gu": "સરખેજ રોઝામાં આપનું સ્વાગત છે, અમદાવાદના સૌથી પ્રખ્યાત ઐતિહાસિક સમુદાયોમાંનો એક. જેમ તમે આ સમાધિઓ, મસ્જિદ અને પેવિલિયન વચ્ચે ચાલો છો, તમે પંદરમી સદીની ઇન્ડો-ઇસ્લામિક વાस्तુકલાનીની સૌથી શાંત કલ્પનાની અંદર છો. સમુદાયનું નામ સૂફી સંત શેખ અહમદ ખાટ્ઠુ ગંજ બખ્શ નામથી ઓળખાય છે, જેમનો દરગાહ અહીં ઉભો છે, અને તે મુખ્યત્વે ગુજરાત સલ્તનત હેઠળ વિકસ્યો — ખાસ કરીને મહમુદાબાદ યુગ દરમિયાન. તેમાં સુલ્તાન મહમુદ બેગડાની સમાધિ આવેલી છે, સલ્તનતના મહાન શાસકોમાંનો એક. ત્રાણકામ ચાપો, ત્રાણકામ બ્રેકેટ અને પટ્ટીઓ, સરળ સ્તંભો, અને મોટું ઐતિહાસિક જળ-તળાવ શોધો જે સ્થળને ઠંડું કરે છે અને ઈમારતોનું પ્રતિબિંબ લે છે. વાस्तુકલાની સમન્વયની માસ્ટરપીસ છે: ઇસ્લામિક ભવ્યતા સ્થાનિક હિંદુ અને જૈન કારિગરીને મળે છે, જેમ કે UNESCO ને ૨૦૧૭માં અમદાવાદના ઐતિહાસિક શહેરને વિશ્વધરોહર યાદીમાં સ્થાન આપ્યું ત્યારે નોંધ્યું. આ પવિત્ર સ્થળ છે — કૃપા કરીને સીદ્ધ પોશાક પહેરો, ઓછો બોલો, અને સદીઓથી મુલાકાતીઓ જેમ શાંત છાया અને પાણીનો આનંદ લો.",
+      "sources": [
+        "UNESCO World Heritage Centre — Historic City of Ahmadabad: https://whc.unesco.org/en/list/1551/",
+        "Ahmedabad Municipal Corporation Heritage Portal: https://heritage.ahmedabadcity.gov.in/",
+        "Gujarat Tourism: https://www.gujarattourism.com/"
+      ],
+      "image_caption_en": "The historic Sarkhej Roza complex beside its water tank, with tombs and mosque structures.",
+      "image_caption_gu": "જળ-તળાવની બાજુમાં ઐતિહાસિક સરખેજ રોઝા સમુદાય, સમાધિઓ અને મસ્જિદ ઈમારતો સાથે."
+    },
+    {
+      "slug": "sidi-saiyyed-mosque",
+      "name_en": "Sidi Saiyyed Mosque",
+      "name_gu": "સીદી સૈયદની જાળી",
+      "alt_names_en": [
+        "Sidi Saiyyed ni Jali",
+        "Sidi Syed Mosque"
+      ],
+      "alt_names_gu": [
+        "સીદી સૈયદની જાળી"
+      ],
+      "category": "religious",
+      "period_en": "1573 — late Gujarat Sultanate period",
+      "period_gu": "૧૫૭૩ — ઉત્તર ગુજરાત સલ્તનત કાળ",
+      "short_intro_en": "Sidi Saiyyed Mosque is a late Sultanate-period mosque famous worldwide for its intricate stone jali (lattice screen) carved with the Tree of Life design.",
+      "short_intro_gu": "સીદી સૈયદની જાળી ઉત્તર સલ્તનત કાળની એક મસ્જિદ છે, જે વિશ્વભરમાં તેના સૂક્ષ્મ પથ્થર જાળી (જાલી) માટે પ્રખ્યાત છે, જેમાં જીવનવૃક્ષની રચના ત્રાણકામથી કોતરેલી છે.",
+      "long_description_en": "The Sidi Saiyyed Mosque was built in 1573 by Sidi Saiyyed, a sixteenth-century nobleman of Ethiopian descent who served the Gujarat Sultanate; historical accounts describe him as a figure of some standing at the Sultanate court. Although the mosque is modest in scale, it carries one of the most celebrated pieces of stone carving in India: the intricate jali, or lattice screen, carved with the Tree of Life design. The jali is a stone panel pierced with geometric and floral openings through which light and air pass, and the Tree of Life motif — a stylised tree whose branches and leaves spread across the panel — is considered a masterpiece of Sultanate stone craftsmanship. The design is so admired that the Tree of Life jali of Sidi Saiyyed has become one of the most reproduced motifs in Indian architecture, copied on gates, memorials and public buildings across the country. The mosque itself displays the late Sultanate style: a courtyard, arcaded walls, domed bays and carved details in the confident provincial idiom that fifteenth- and sixteenth-century Gujarat developed. For visitors, the highlight is straightforward — stand before the jali and study the interlace of stone, the way the Tree of Life seems to grow through the panel, and the play of light and shadow it creates through the day. The mosque remains a working place of worship, so visits should be respectful of prayer times and local custom.",
+      "long_description_gu": "સીદી સૈયદની જાળી ૧૫૭૩માં સીદી સૈયદ દ્વારા બંધાઈ હતી, એક ષોળ્હમી સદીના એથિઓપિયન વંશીય મહંત જેમણે ગુજરાત સલ્તનતની સેવા કરી; ઐતિહાસિક વર્ણનો તેને સલ્તનત દરબારમાં કેટલાક સ્થાનના વ્યક્તિ તરીકે વર્ણવે છે. જોકે મસ્જિદ માપમાં નમ્ર છે, તે ભારતમાં સૌથી પ્રખ્યાત પથ્થર ત્રાણકામના તત્ત્વોમાંનું એક ધરાવે છે: સૂક્ષ્મ જાળી, અથવા જાલી પટ્ટી, જે જીવનવૃક્ષની રચના સાથે કોતરેલી છે. જાલી એક પથ્થર પેનલ છે જેમાં ભૂમિતિ અને પુષ્પ છિદ્રો છે જેમના દ્વારા પ્રકાશ અને હવા પસાર થાય છે, અને જીવનવૃક્ષનું પ્રતીક — એક શैલીકૃત વૃક્ષ જેની શાખાઓ અને પર્ણો પેનલમાં ફેલાય છે — સલ્તનત પથ્થર કારિગરીની માસ્ટરપીસ ગણાય છે. ડિઝાઈન એટલું પ્રશંસનીય છે કે સીદી સૈયદનું જીવનવૃક્ષ જાલી જીવનવૃક્ષ પ્રતીક ભારતીય વાस्तुકલામાં સૌથી વધુ पुनરुત્પાદિત થયેલા પ્રતીકોમાંનું બની ગયું છે, દેશભરના દરવાજા, સ્મારકો અને જાહિર ઈમારતો પર નકલ કરવામાં આવ્યું છે. મસ્જિદ પોતે ઉત્તર સલ્તનત શैલી પ્રદર્શિત કરે છે: એક આંગણો, ચાપવાળી દીવાલો, ગુંબજીય ખાણા અને ત્રાણકામ વિગતો આત્મવિશ્વાસપૂર્ણ પ્રાંતિક રીતમાં જેમણે પંદરમી અને ષોળ્હમી સદીની ગુજરાત વિકસાવી. મુલાકાતીઓ માટે, મુખ્ય આકર્ષણ સીદ્ધ છે — જાળી સામે ઉભા રહો અને પથ્થરની ગુંઠાઈનો અભ્યાસ કરો, કેમ કે જીવનવૃક્ષ પેનલમાં ઉગતું જણાય છે, અને દિવસभर તે સર્જતી પ્રકાશ અને છાयाની રમત. મસ્જિદ એક ચાલુ પૂજા સ્થળ રહેલી છે, તેથી મુલાકાતો પ્રાર્થના સમય અને સ્થાનિક રીતિનો સન્માન કરવી જોઈએ.",
+      "architectural_highlights_en": [
+        "The celebrated stone jali (lattice screen) carved with the Tree of Life design",
+        "Geometric and floral piercings that filter light and air",
+        "Late Sultanate courtyard mosque with arcaded walls and domed bays",
+        "Carved details in the confident provincial idiom of Sultanate Gujarat",
+        "A design so admired it has been copied across Indian architecture"
+      ],
+      "architectural_highlights_gu": [
+        "જીવનવૃક્ષની રચના સાથે કોતરેલી પ્રખ્યાત પથ્થર જાળી (જાલી)",
+        "પ્રકાશ અને હવાને ছાણતા ભૂમિતિ અને પુષ્પ છિદ્રો",
+        "ઉત્તર સલ્તનત આંગણી મસ્જિદ ચાપવાળી દીવાલો અને ગુંબજીય ખાણા",
+        "સલ્તનત ગુજરાતના આત્મવિશ્વાસપૂર્ણ પ્રાંતિક રીતમાં ત્રાણકામ વિગતો",
+        "એક ડિઝાઈન જેટલું પ્રશંસનીય કે તે ભારતીય વાस्तુકલામાં નકલ કરવામાં આવ્યું"
+      ],
+      "facts_en": [
+        "The mosque was built in 1573 by Sidi Saiyyed, a nobleman of Ethiopian descent who served the Gujarat Sultanate.",
+        "Its stone jali (lattice screen) carved with the Tree of Life design is considered a masterpiece of Sultanate stone carving.",
+        "The Tree of Life motif of Sidi Saiyyed has been one of the most reproduced motifs in Indian architecture.",
+        "The jali filters light and air, creating a play of pattern and shadow.",
+        "The mosque remains a working place of worship in the old city."
+      ],
+      "facts_gu": [
+        "મસ્જિદ ૧૫૭૩માં સીદી સૈયદ દ્વારા બંધાઈ હતી, એક એથિઓપિયન વંશીય મહંત જેમણે ગુજરાત સલ્તનતની સેવા કરી.",
+        "તેની જીવનવૃક્ષની રચના સાથે કોતરેલી પથ્થર જાળી (જાલી) સલ્તનત પથ્થર ત્રાણકામની માસ્ટરપીસ ગણાય છે.",
+        "સીદી સૈયદનું જીવનવૃક્ષ પ્રતીક ભારતીય વાस्तુકલામાં સૌથી વધુ पुनરुત્પાદિત થયેલા પ્રતીકોમાંનું એક રહ્યું છે.",
+        "જાલી પ્રકાશ અને હવાને ছાણે છે, પેટર્ન અને છાयाની રમત સર્જે છે.",
+        "મસ્જિદ જૂના શહેરમાં એક ચાલુ પૂજા સ્થળ રહેલી છે."
+      ],
+      "timeline": [
+        {
+          "year_en": "1411",
+          "year_gu": "૧૪૧૧",
+          "event_en": "Ahmedabad is founded by Sultan Ahmed Shah I as the Sultanate capital.",
+          "event_gu": "સુલ્તાન અહમદ શાહ I સલ્તનત રાજધાની તરીકે અમદાવાદની સ્થાપના કરે છે."
+        },
+        {
+          "year_en": "1573",
+          "year_gu": "૧૫૭૩",
+          "event_en": "The Sidi Saiyyed Mosque is built by Sidi Saiyyed in the late Sultanate period.",
+          "event_gu": "ઉત્તર સલ્તનત કાળમાં સીદી સૈયદની જાળી મસ્જિદ સીદી સૈયદ દ્વારા બંધાય છે."
+        },
+        {
+          "year_en": "2017",
+          "year_gu": "૨૦૧૭",
+          "event_en": "The Historic City of Ahmadabad is inscribed on the UNESCO World Heritage List.",
+          "event_gu": "અમદાવાદનું ઐતિહાસિક શહેર UNESCO વિશ્વધરોહર યાદીમાં સ્થાન મેળવે છે."
+        }
+      ],
+      "cultural_significance_en": "Sidi Saiyyed Mosque is a landmark of the late Sultanate period and of Indian stone carving. Its Tree of Life jali shows how Sultanate architecture absorbed and transformed local decorative traditions, and the motif's wide reproduction testifies to the design's enduring influence on Indian architecture and craft.",
+      "cultural_significance_gu": "સીદી સૈયદની જાળી ઉત્તર સલ્તનત કાળ અને ભારતીય પથ્થર ત્રાણકામનું એક લેન્ડમાર્ક છે. તેનું જીવનવૃક્ષ જાલી બતાવે છે કે કેમ સલ્તનત વાस्तુકલાએ સ્થાનિક અલંકિક પરંપરાઓને શોષી લીધી અને બદલી, અને પ્રતીકની વિસ્તૃત पुनरावૃત્તિ ડિઝાઈનની ભારતીય વાस्तુકલા અને કારિગરી પરના લાંબા પ્રભાવનો સાક્ષી આપે છે.",
+      "etiquette_en": "The mosque is a working place of worship. Dress modestly, remove shoes where required, be respectful during prayer times, and note that parts of the mosque may be reserved for worshippers. Visit the jali screen quietly and avoid flash photography inside.",
+      "etiquette_gu": "મસ્જિદ એક ચાલુ પૂજા સ્થળ છે. સીદ્ધ પોશાક પહેરો, જ્યાં જરૂરી હોય ત્યાં બૂટ ઉતારો, પ્રાર્થના સમયે સન્માનપૂર્વક વર્તો, અને નોંધો કે મસ્જિદના કેટલાક ભાગો પૂજારીઓ માટે અનામત હોઈ શકે છે. જાળી પટ્ટીની શાંતિથી મુલાકાત લો અને અંદર ફ્લેશ ફોટોગ્રાફી टालો.",
+      "visit_duration_min": null,
+      "narration_script_en": "Welcome to the Sidi Saiyyed Mosque, home of one of the most celebrated stone carvings in India. As you stand before this intricate jali — the lattice screen — look closely at the Tree of Life design carved into the stone. Its branches and leaves spread across the panel in geometric and floral interlace, filtering light and air and casting a play of pattern and shadow. The mosque was built in 1573 by Sidi Saiyyed, a nobleman of Ethiopian descent who served the Gujarat Sultanate. Although the building is modest in scale, its jali is considered a masterpiece of Sultanate stone craftsmanship, and the Tree of Life motif has become one of the most reproduced designs in Indian architecture — copied on gates, memorials and public buildings across the country. Stand a little longer and watch how the pattern changes as the light moves through the day. The mosque remains a working place of worship, so please be respectful of prayer times and local custom.",
+      "narration_script_gu": "સીદી સૈયદની જાળીમાં આપનું સ્વાગત છે, ભારતના સૌથી પ્રખ્યાત પથ્થર ત્રાણકામોમાંના એકનું ઘર. જેમ તમે આ સૂક્ષ્મ જાળી — જાલી પટ્ટી — સામે ઉભા છો, પથ્થરમાં કોતરેલી જીવનવૃક્ષની રચના પર ધ્યાનથી જુઓ. તેની શાખાઓ અને પર્ણો પેનલમાં ભૂમિતિ અને પુષ્પ ગુંઠાઈમાં ફેલાય છે, પ્રકાશ અને હવાને ছાણે છે અને પેટર્ન અને છાयाની રમત નાખે છે. મસ્જિદ ૧૫૭૩માં સીદી સૈયદ દ્વારા બંધાઈ હતી, એક એથિઓપિયન વંશીય મહંત જેમણે ગુજરાત સલ્તનતની સેવા કરી. જોકે ઈમારત માપમાં નમ્ર છે, તેની જાલી સલ્તનત પથ્થર કારિગરીની માસ્ટરપીસ ગણાય છે, અને જીવનવૃક્ષ પ્રતીક ભારતીય વાस्तુકલામાં સૌથી વધુ पुनરुત્પાદિત ડિઝાઈનોમાંનું બની ગયું છે — દેશભરના દરવાજા, સ્મારકો અને જાહિર ઈમારતો પર નકલ કરવામાં આવ્યું. थોડી વધુ ઉભા રહો અને જુઓ કેમ દિવसभर પ્રકાશ ચાલે ત્યારે પેટર્ન બદલાય છે. મસ્જિદ એક ચાલુ પૂજા સ્થળ રહેલી છે, તેથી કૃપા કરીને પ્રાર્થના સમય અને સ્થાનિક રીતિનો સન્માન કરો.",
+      "sources": [
+        "UNESCO World Heritage Centre — Historic City of Ahmadabad: https://whc.unesco.org/en/list/1551/",
+        "Ahmedabad Municipal Corporation Heritage Portal: https://heritage.ahmedabadcity.gov.in/",
+        "Gujarat Tourism: https://www.gujarattourism.com/"
+      ],
+      "image_caption_en": "The intricate stone jali of Sidi Saiyyed Mosque, carved with the Tree of Life design.",
+      "image_caption_gu": "સીદી સૈયદની જાળીની સૂક્ષ્મ પથ્થર જાળી, જીવનવૃક્ષની રચના સાથે કોતરેલી."
+    },
+    {
+      "slug": "jama-masjid",
+      "name_en": "Jama Masjid",
+      "name_gu": "જામા મસ્જિદ",
+      "alt_names_en": [
+        "Jami Masjid",
+        "Ahmed Shah's Mosque"
+      ],
+      "alt_names_gu": [
+        "જામા મસ્જિદ",
+        "જામિ મસ્જિદ"
+      ],
+      "category": "religious",
+      "period_en": "1424 — Gujarat Sultanate period",
+      "period_gu": "૧૪૨૪ — ગુજરાત સલ્તનત કાળ",
+      "short_intro_en": "Jama Masjid is the grand mosque that Sultan Ahmed Shah I commissioned in 1424 shortly after founding Ahmedabad, and it remains one of the city's most important places of worship.",
+      "short_intro_gu": "જામા મસ્જિદ ભવ્ય મસ્જિદ છે જે સુલ્તાન અહમદ શાહ I અમદાવાદની સ્થાપના પછી ટૂંક સમયમાં ૧૪૨૪માં કરાવી હતી, અને તે આજે શહેરના સૌથી મહત્વના પૂજા સ્થળોમાંનો એક રહેલો છે.",
+      "long_description_en": "The Jama Masjid was commissioned by Sultan Ahmed Shah I in 1424, one of the first major building projects of the young capital he had founded in 1411. As one of the largest mosques in Ahmedabad, it has long anchored the religious life of the old city. The mosque is arranged around a vast courtyard with rows of pillars supporting arcades, leading to a prayer hall with domed bays and a mihrab wall. Its sandstone and brick construction displays the confident Sultanate style that fifteenth-century Gujarat developed: carved bands, bracket motifs, and a fusion of Islamic monumentality with local craftsmanship. UNESCO's description of the Historic City of Ahmadabad notes that Sultanate rulers reused elements of local religious buildings and allowed local craftsmen full freedom, producing a unique provincial idiom — the Jama Masjid is a fine example of this approach. The mosque's large maidan (open esplanade) to the north and south, as UNESCO records, shaped the surrounding suburbs that grew in succeeding phases. Today the Jama Masjid remains a living place of worship and a landmark of the old city's Sultanate heritage. Visitors should dress modestly, remove shoes where required, and be respectful of prayer times; non-worshipping visitors may be restricted from parts of the prayer hall during services.",
+      "long_description_gu": "જામા મસ્જિદ સુલ્તાન અહમદ શાહ I દ્વારા ૧૪૨૪માં કરાવવામાં આવી હતી, તે જૂન રાજધાનીના પહેલા મહત્વના બાંધકામ પ્રકલ્પોમાંની એક જે તેમણે ૧૪૧૧માં સ્થાપી હતી. અમદાવાદમાં સૌથી મોટી મસ્જિદોમાંની એક તરીકે, તેने લાંબા સમયથી જૂના શહેરના ધાર્મિક જીવનને આધાર આપ્યો છે. મસ્જિદ એક વિશાળ આંગણાની આસપાસ ગોઠવેલી છે જેમાં સ્તંભોની હરોળો ચાપાનો સહારો આપે છે, ગુંબજીય ખાણા અને મિહરાબ દીવાલ સાથે પ્રાર્થના હોલ તરફ લઈ જાય છે. તેની રેતપથ્થર અને ઈંટની ઈમારત પંદરમી સદીની ગુજરાતે વિકસાવેલી આત્મવિશ્વાસપૂર્ણ સલ્તનત શैલી પ્રદર્શિત કરે છે: ત્રાણકામ પટ્ટીઓ, બ્રેકેટ પ્રતીકો, અને ઇસ્લામિક ભવ્યતા અને સ્થાનિક કારિગરીનો સમન્વય. UNESCO ના અમદાવાદના ઐતિહાસિક શહેરના વર્ણનમાં નોંધાયું છે કે સલ્તનત શાસકોએ સ્થાનિક ધાર્મિક ઈમારતોના તત્ત્વો पुन:ઉપયોગ કર્યા અને સ્થાનિક કારિગરીને પૂર્ણ સ્વાતંત્ર્ય આપ્યું, એક વિશિષ્ટ પ્રાંતિક રીત ઉત્પન્ન કરી — જામા મસ્જિદ આ દૃષ્ટિકોણનો સુંદર ઉદાહરણ છે. મસ્જિદનો મોટો મૈદાન (ખુલો મેદાન) ઉત્તર અને દક્ષિણમાં, જેમ કે UNESCO નોંધ્યું છે, આસપાસના ઉપશહેરોને આકાર આપ્યો જે આગલી અવસ્થાઓમાં વિકસ્યા. આજે જામા મસ્જિદ એક જીવંત પૂજા સ્થળ અને જૂના શહેરની સલ્તનત વિરાસતનો લેન્ડમાર્ક રહેલી છે. મુલાકાતીઓએ સીદ્ધ પોશાક પહેરવો જોઈએ, જ્યાં જરૂરી હોય ત્યાં બૂટ ઉતારવા, અને પ્રાર્થના સમયનો સન્માન કરવો જોઈએ; નન-પૂજારી મુલાકાતીઓ પ્રાર્થના હોલના કેટલાક ભાગોથી વંચિત રહી શકે છે સેવાઓ દરમિયાન.",
+      "architectural_highlights_en": [
+        "A vast courtyard with rows of pillars and arcades",
+        "Domed prayer hall with a mihrab wall",
+        "Sandstone and brick Sultanate construction with carved bands and bracket motifs",
+        "The large maidan (esplanade) north and south that shaped the surrounding city",
+        "One of the largest mosques in Ahmedabad, commissioned in 1424"
+      ],
+      "architectural_highlights_gu": [
+        "સ્તંભોની હરોળો અને ચાપા સાથે એક વિશાળ આંગણો",
+        "મિહરાબ દીવાલ સાથે ગુંબજીય પ્રાર્થના હોલ",
+        "ત્રાણકામ પટ્ટીઓ અને બ્રેકેટ પ્રતીકો સાથે રેતપથ્થર અને ઈંટની સલ્તનત ઈમારત",
+        "મોટો મૈદાન (મેદાન) ઉત્તર અને દક્ષિણમાં જેમણે આસપાસનું શહેર આકાર આપ્યું",
+        "અમદાવાદમાં સૌથી મોટી મસ્જિદોમાંની એક, ૧૪૨૪માં કરાવેલી"
+      ],
+      "facts_en": [
+        "The Jama Masjid was commissioned by Sultan Ahmed Shah I in 1424, shortly after the founding of Ahmedabad.",
+        "It is one of the largest mosques in the city and anchors the old city's religious life.",
+        "Its courtyard has rows of pillars and arcades leading to a domed prayer hall.",
+        "UNESCO notes that Sultanate architecture reused local religious building elements and employed local craftsmen freely.",
+        "The large maidan north and south of the mosque shaped the surrounding suburbs in later phases."
+      ],
+      "facts_gu": [
+        "જામા મસ્જિદ સુલ્તાન અહમદ શાહ I દ્વારા ૧૪૨૪માં કરાવવામાં આવી હતી, અમદાવાદની સ્થાપના પછી ટૂંક સમયમાં.",
+        "તે શહેરમાં સૌથી મોટી મસ્જિદોમાંની એક છે અને જૂના શહેરના ધાર્મિક જીવનને આધાર આપે છે.",
+        "તેના આંગણામાં સ્તંભોની હરોળો અને ચાપા છે જે ગુંબજીય પ્રાર્થના હોલ તરફ લઈ જાય છે.",
+        "UNESCO નોંધે છે કે સલ્તનત વાस्तુકલાએ સ્થાનિક ધાર્મિક બાંધકામ તત્ત્વો पुन:ઉપયોગ કર્યા અને સ્થાનિક કારિગરીઓને સ્વાતંત્ર્યથી રોજગારી આપી.",
+        "મસ્જિદના ઉત્તર અને દક્ષિણનો મોટો મૈદાન આસપાસના ઉપશહેરોને પછીની અવસ્થાઓમાં આકાર આપ્યો."
+      ],
+      "timeline": [
+        {
+          "year_en": "1411",
+          "year_gu": "૧૪૧૧",
+          "event_en": "Sultan Ahmed Shah I founds Ahmedabad as the capital of the Gujarat Sultanate.",
+          "event_gu": "સુલ્તાન અહમદ શાહ I ગુજરાત સલ્તનતની રાજધાની તરીકે અમદાવાદની સ્થાપના કરે છે."
+        },
+        {
+          "year_en": "1424",
+          "year_gu": "૧૪૨૪",
+          "event_en": "The Jama Masjid is commissioned by Sultan Ahmed Shah I as one of the first major projects of the new capital.",
+          "event_gu": "જામા મસ્જિદ સુલ્તાન અહમદ શાહ I દ્વારા નવી રાજધાનીના પહેલા મહત્વના પ્રકલ્પોમાંનો એક તરીકે કરાવવામાં આવે છે."
+        },
+        {
+          "year_en": "2017",
+          "year_gu": "૨૦૧૭",
+          "event_en": "The Historic City of Ahmadabad is inscribed on the UNESCO World Heritage List.",
+          "event_gu": "અમદાવાદનું ઐતિહાસિક શહેર UNESCO વિશ્વધરોહર યાદીમાં સ્થાન મેળવે છે."
+        }
+      ],
+      "cultural_significance_en": "The Jama Masjid is a founding monument of Ahmedabad and a living centre of the old city's religious life. Its architecture — courtyard, arcades, domes and carved detail — expresses the Sultanate's confident blending of Islamic monumentality with local craftsmanship, a blend UNESCO highlighted when it inscribed the Historic City of Ahmadabad on the World Heritage List.",
+      "cultural_significance_gu": "જામા મસ્જિદ અમદાવાદની એક સ્થાપના સ્મારક છે અને જૂના શહેરના ધાર્મિક જીવનનું એક જીવંત કેન્દ્ર છે. તેની વાस्तુકલાની — આંગણો, ચાપા, ગુંબજ અને ત્રાણકામ વિગત — ઇસ્લામિક ભવ્યતા અને સ્થાનિક કારિગરીના સલ્તનતના આત્મવિશ્વાસપૂર્ણ સમન્વયની અભિવ્યક્તિ કરે છે, એક સમન્વય જેમણે UNESCO ને ૨૦૧૭માં અમદાવાદના ઐતિહાસિક શહેરને વિશ્વધરોહર યાદીમાં સ્થાન આપ્યું ત્યારે ઉભાર્યો.",
+      "etiquette_en": "The Jama Masjid is a working mosque. Dress modestly, remove shoes where required, and be respectful during the five daily prayers. Non-worshipping visitors should follow local signs about access to the prayer hall and may be restricted during services.",
+      "etiquette_gu": "જામા મસ્જિદ એક ચાલુ મસ્જિદ છે. સીદ્ધ પોશાક પહેરો, જ્યાં જરૂરી હોય ત્યાં બૂટ ઉતારો, અને પাঁચ દૈનિક પ્રાર્થનાઓ દરમિયાન સન્માનપૂર્વક વર્તો. નન-પૂજારી મુલાકાતીઓએ પ્રાર્થના હોલના પ્રવેશ વિશે સ્થાનિક સૂચનોનું પાલન કરવું જોઈએ અને સેવાઓ દરમિયાન પ્રવેશ મર્યાદિત હોઈ શકે છે.",
+      "visit_duration_min": null,
+      "narration_script_en": "Welcome to the Jama Masjid, one of the founding monuments of Ahmedabad. Sultan Ahmed Shah I commissioned this grand mosque in 1424, one of the first major building projects of the capital he had founded in 1411. As you walk through the courtyard, notice the rows of pillars and arcades that lead you to the domed prayer hall and its mihrab wall. The sandstone and brick construction shows the confident Sultanate style that fifteenth-century Gujarat made its own: carved bands, bracket motifs, and a fusion of Islamic monumentality with local craftsmanship. UNESCO's description of the Historic City of Ahmadabad notes that Sultanate rulers reused elements of local religious buildings and gave local craftsmen full freedom — a approach that produced a unique provincial idiom, and the Jama Masjid is a fine example of it. The large maidan north and south of the mosque shaped the suburbs that grew around it in later phases. This is still a living place of worship: please dress modestly, remove shoes where required, and be respectful of prayer times.",
+      "narration_script_gu": "જામા મસ્જિદમાં આપનું સ્વાગત છે, અમદાવાદની સ્થાપના સ્મારકોમાંની એક. સુલ્તાન અહમદ શાહ I આ ભવ્ય મસ્જિદ ૧૪૨૪માં કરાવી હતી, તે પહેલા મહત્વના બાંધકામ પ્રકલ્પોમાંનો એક જે તેમણે ૧૪૧૧માં સ્થાપેલી રાજધાની માટે હતા. જેમ તમે આંગણામાં ચાલો છો, નોંધો સ્તંભોની હરોળો અને ચાપા જે તમને ગુંબજીય પ્રાર્થના હોલ અને તેના મિહરાબ દીવાલ તરફ લઈ જાય છે. રેતપથ્થર અને ઈંટની ઈમારત પંદરમી સદીની ગુજરાતે પોતાની બનાવેલી આત્મવિશ્વાસપૂર્ણ સલ્તનત શैલી બતાવે છે: ત્રાણકામ પટ્ટીઓ, બ્રેકેટ પ્રતીકો, અને ઇસ્લામિક ભવ્યતા અને સ્થાનિક કારિગરીનો સમન્વય. UNESCO ના અમદાવાદના ઐતિહાસિક શહેરના વર્ણનમાં નોંધાયું છે કે સલ્તનત શાસકોએ સ્થાનિક ધાર્મિક ઈમારતોના તત્ત્વો पुन:ઉપયોગ કર્યા અને સ્થાનિક કારિગરીઓને પૂર્ણ સ્વાતંત્ર્ય આપ્યું — એક દૃષ્ટિકોણ જેમણે એક વિશિષ્ટ પ્રાંતિક રીત ઉત્પન્ન કરી, અને જામા મસ્જિદ ત (line truncated)",
+      "sources": [
+        "UNESCO World Heritage Centre — Historic City of Ahmadabad: https://whc.unesco.org/en/list/1551/",
+        "Ahmedabad Municipal Corporation Heritage Portal: https://heritage.ahmedabadcity.gov.in/",
+        "Gujarat Tourism: https://www.gujarattourism.com/"
+      ],
+      "image_caption_en": "The grand sandstone entrance of Jama Masjid, commissioned by Sultan Ahmed Shah I in 1424.",
+      "image_caption_gu": "જામા મસ્જિદનું ભવ્ય રેતપથ્થર પ્રવેશદ્વાર, સુલ્તાન અહમદ શાહ I દ્વારા ૧૪૨૪માં કરાવેલું."
+    },
+    {
+      "slug": "teen-darwaza",
+      "name_en": "Teen Darwaza",
+      "name_gu": "ત્રણ દરવાજા",
+      "alt_names_en": [
+        "Teen Darwaja",
+        "Three Gates"
+      ],
+      "alt_names_gu": [
+        "ત્રણ દરવાજા"
+      ],
+      "category": "architecture",
+      "period_en": "1430 — Gujarat Sultanate period",
+      "period_gu": "૧૪૩૦ — ગુજરાત સલ્તનત કાળ",
+      "short_intro_en": "Teen Darwaza — the 'Three Gates' — is a majestic Sultanate-era gateway built in 1430 as the ceremonial entrance to Bhadra Fort, the heart of Ahmedabad's old city.",
+      "short_intro_gu": "ત્રણ દરવાજા — 'ત્રણ દરવાજા' — ૧૪૩૦માં બંધાયેલું એક ભવ્ય સલ્તનત કાળનું દરવાજા છે, જે અમદાવાદના જૂના શહેરના હૃદય ભદ્ર કિલ્લાનો સમારોહ પ્રવેશદ્વાર છે.",
+      "long_description_en": "Teen Darwaza, meaning 'Three Gates' in Gujarati, is a monumental gateway built in 1430 by Sultan Ahmed Shah I as the ceremonial entrance to Bhadra Fort, the citadel with which he founded Ahmedabad in 1411. UNESCO's description of the Historic City of Ahmadabad records that the fort, the three gates at the end of the Maidan-e-Shahi and the Jama Masjid, with a large maidan on its north and south, were the first acts of Sultan Ahmed Shah to establish this Islamic town. The gateway has three grand arches: a tall central arch flanked by two lower ones, a composition that gives the structure its name and its processional scale. Historically, Teen Darwaza served as a royal and ceremonial entrance — a threshold between the everyday city and the seat of power behind it. It stood at the eastern end of the great esplanade associated with the Jama Masjid, and together with the fort it anchored the young capital's plan. Over six centuries the fort and gates have seen sultans, Mughals and the British era, and the surrounding Maidan has remained a public civic space. Today Teen Darwaza survives as a landmark junction in the old city, a living monument to Ahmedabad's Sultanate founding. Visitors should admire it from the roadside: it is a public monument in a busy historic area, with no climbing and little formal visitor infrastructure, so traffic safety and respect for the surrounding civic life matter.",
+      "long_description_gu": "ત્રણ દરવાજા, ગુજરાતીમાં 'ત્રણ દરવાજા' એવો અર્થ કરે છે, એક સ્મારક દરવાજા છે જે ૧૪૩૦માં સુલ્તાન અહમદ શાહ I દ્વારા ભદ્ર કિલ્લા, તે કિલ્લો જેમણે ૧૪૧૧માં અમદાવાદની સ્થાપના કરી, નો સમારોહ પ્રવેશદ્વાર તરીકે બંધાવવામાં આવ્યો હતો. UNESCO ના અમદાવાદના ઐતિહાસિક શહેરના વર્ણનમાં નોંધાયું છે કે કિલ્લો, મૈદાન-એ-શાહીના છેડે ત્રણ દરવાજા અને જામા મસ્જિદ, તેના ઉત્તર અને દક્ષિણમાં એક મોટો મૈદાન સાથે, સુલ્તાન અહમદ શાહના આ ઇસ્લામિક શહેર સ્થાપવાના પહેલા કાર્યો હતા. દરવાજામાં ત્રણ ભવ્ય ચાપો છે: એક ઊંચો કેન્દ્રીય ચાપ જેની બંને બાજુ બે નીચલા ચાપો છે, એક રચના જે તેને તેનું નામ અને તેની પ્રોસેશનલ માપ આપે છે. ઐતિહાસિક રીતે, ત્રણ દરવાજા એક રાજकीય અને સમારોહ પ્રવેશ તરીકે સેવા આપ્યો — રોજિંદા શહેર અને પછીની સત્તાના સ્થાન વચ્ચેની એક દહની. તે જામા મસ્જિદ સાથે સંબંધિત મહાન મૈદાનના પૂર્વી છેડે ઉ (line truncated)",
+      "architectural_highlights_en": [
+        "Three grand arches — a tall central arch flanked by two lower ones",
+        "A ceremonial, processional-scale gateway to Bhadra Fort",
+        "Sultanate-era masonry with the confident provincial style of 1430s Ahmedabad",
+        "Position at the end of the great Maidan esplanade",
+        "A living landmark at a junction of the old city"
+      ],
+      "architectural_highlights_gu": [
+        "ત્રણ ભવ્ય ચાપો — એક ઊંચો કેન્દ્રીય ચાપ જેની બંને બાજુ બે નીચલા ચાપો",
+        "ભદ્ર કિલ્લા તરફ એક સમારોહ, પ્રોસેશનલ-માપનો દરવાજો",
+        "સલ્તનત કાળની ઈમારત ૧૪૩૦ના અમદાવાદની આત્મવિશ્વાસપૂર્ણ પ્રાંતિક શैલી સાથે",
+        "મહાન મૈદાન મૈદાનના છેડે સ્થાન",
+        "જૂના શહેરના એક જંકશન પર એક જીવંત લેન્ડમાર્ક"
+      ],
+      "facts_en": [
+        "Teen Darwaza was built in 1430 by Sultan Ahmed Shah I.",
+        "It served as the ceremonial entrance to Bhadra Fort, the citadel that anchored the new capital.",
+        "Its name means 'Three Gates', after its three grand arches.",
+        "UNESCO records the fort, the three gates and the Jama Masjid as among Sultan Ahmed Shah's first acts in establishing the town.",
+        "It stands at the end of the great Maidan esplanade associated with the Jama Masjid."
+      ],
+      "facts_gu": [
+        "ત્રણ દરવાજા ૧૪૩૦માં સુલ્તાન અહમદ શાહ I દ્વારા બંધાવવામાં આવ્યો હતો.",
+        "તે ભદ્ર કિલ્લા, તે કિલ્લો જેમણે નવી રાજધાનીને આધાર આપ્યો, નો સમારોહ પ્રવેશ તરીકે સેવા આપ્યો.",
+        "તેનું નામ 'ત્રણ દરવાજા' એટલે તેના ત્રણ ભવ્ય ચાપો પછી નામ રાખ્યું.",
+        "UNESCO નોંધે છે કે કિલ્લો, ત્રણ દરવાજા અને જામા મસ્જિદ સુલ્તાન અહમદ શાહના શહેર સ્થાપનાના પહેલા કાર્યોમાંનો એક છે.",
+        "તે જામા મસ્જિદ સાથે સંબંધિત મહાન મૈદાન મૈદાનના છેડે ઉભો છે."
+      ],
+      "timeline": [
+        {
+          "year_en": "1411",
+          "year_gu": "૧૪૧૧",
+          "event_en": "Sultan Ahmed Shah I founds Ahmedabad and begins the Bhadra Fort citadel.",
+          "event_gu": "સુલ્તાન અહમદ શાહ I અમદાવાદની સ્થાપના કરે છે અને ભદ્ર કિલ્લો કિલ્લો શરૂ કરે છે."
+        },
+        {
+          "year_en": "1424",
+          "year_gu": "૧૪૨૪",
+          "event_en": "The Jama Masjid is commissioned, shaping the Maidan esplanade beside Teen Darwaza.",
+          "event_gu": "જામા મસ્જિદ કરાવવામાં આવે છે, ત્રણ દરવાજા બાજુના મૈદાન મૈદાનને આકાર આપે છે."
+        },
+        {
+          "year_en": "1430",
+          "year_gu": "૧૪૩૦",
+          "event_en": "Teen Darwaza is built as the ceremonial entrance to Bhadra Fort.",
+          "event_gu": "ત્રણ દરવાજા ભદ્ર કિલ્લા નો સમારોહ પ્રવેશદ્વાર તરીકે બંધાય છે."
+        },
+        {
+          "year_en": "2017",
+          "year_gu": "૨૦૧૭",
+          "event_en": "The Historic City of Ahmadabad is inscribed on the UNESCO World Heritage List.",
+          "event_gu": "અમદાવાદનું ઐતિહાસિક શહેર UNESCO વિશ્વધરોહર યાદીમાં સ્થાન મેળવે છે."
+        }
+      ],
+      "cultural_significance_en": "Teen Darwaza is a founding monument of Ahmedabad and a symbol of the city's Sultanate origins. As a ceremonial gate, it represents the threshold between everyday city life and royal power, and its survival at a busy old-city junction keeps that six-century story visible in daily life.",
+      "cultural_significance_gu": "ત્રણ દરવાજા અમદાવાદનું એક સ્થાપના સ્મારક છે અને શહેરની સલ્તનત ઉત્પત્તિનું પ્રતીક છે. એક સમારોહ દરવાજા તરીકે, તે રોજિંદા શહેર જીવન અને રાજकीય સત્તા વચ્ચેની દહનીનું પ્રતિનિધત્વ કરે છે, અને ભીડવાળા જૂના શહેર જંકશન પર તેનું અસ્તિત્વ તે ષড્ષ્ઠ સદીઓની વાતને રોજિંદા જીવનમાં દૃશ્યમાન રાખે છે.",
+      "etiquette_en": "Teen Darwaza is a public monument in a busy old-city area. Admire it from the roadside, keep traffic safety in mind, do not climb on the structure, and respect the surrounding civic life and shops.",
+      "etiquette_gu": "ત્રણ દરવાજા એક ભીડવાળા જૂના શહેર વિસ્તારમાં એક જાહિર સ્મારક છે. તેને રોડસાઇડ તરફથી જોઈને સરખામણી કરો, ટ્રાફિક સુરક્ષાનું ધ્યાન રાખો, ઈમારત પર ચડો નહીં, અને આસપાસની નાગરિક જીવન અને દુકાનોનો સન્માન કરો.",
+      "visit_duration_min": null,
+      "narration_script_en": "Welcome to Teen Darwaza — the Three Gates of Ahmedabad. As you face this monumental gateway, you are looking at one of the founding monuments of the city. Sultan Ahmed Shah I had it built in 1430 as the ceremonial entrance to Bhadra Fort, the citadel he had begun when he founded Ahmedabad in 1411. UNESCO records that the fort, these three gates and the Jama Masjid were among his first acts in establishing this Islamic town. Notice the three grand arches: a tall central arch flanked by two lower ones — a composition that gives the gateway its name and its processional scale. Historically, Teen Darwaza was a royal threshold between the everyday city and the seat of power behind it, standing at the end of the great Maidan esplanade beside the Jama Masjid. Over six centuries, sultans, Mughals and the British era have passed beneath these arches. Today it remains a living landmark at a busy old-city junction — please admire it from the roadside, keep traffic safety in mind, and do not climb on the structure.",
+      "narration_script_gu": "ત્રણ દરવાજામાં આપનું સ્વાગત છે — અમદાવાદના ત્રણ દરવાજા. જેમ તમે આ સ્મારક દરવાજા સામે મુખ કરો છો, તમે શહેરના એક સ્થાપના સ્મારક તરફ જોઈ રહ્યા છો. સુલ્તાન અહમદ શાહ I તે ૧૪૩૦માં બંધાવ્યો હતો ભદ્ર કિલ્લો નો સમારોહ પ્રવેશદ્વાર તરીકે, તે કિલ્લો જે તેમણે ૧૪૧૧માં અમદાવાદની સ્થાપના કરતી વખતે શરૂ કર્યો હતો. UNESCO નોંધે છે કે કિલ્લો, આ ત્રણ દરવાજા અને જામા મસ્જિદ તેમના શહેર સ્થાપનાના પહેલા કાર્યોમાંનો એક હતા. તેના ત્રણ ભવ્ય ચાપો નોંધો: એક ઊંચો કેન્દ્રીય ચાપ જેની બંને બાજુ બે નીચલા ચાપો — એક રચના જે દરવાજાને તેનું નામ અને પ્રોસેશનલ માપ આપે છે. ઐતિહાસિક રીતે, ત્રણ દરવાજા રોજિંદા શહેર અને પછીની સત્તાના સ્થાન વચ્ચે એક રાજकीય દહની હતો, જામા મસ્જિદ બાજુના મહાન મૈદાન મૈદાનના છેડે ઉભો. ષড્ષ્ઠ સદીઓમાં, સલ્તનતો, મુઘલો અને બ્રિટિશ યુગે આ ચાપો નીચેથી પસાર થયા છે. આજે તે એક ભીડવાળા જૂ (line truncated)",
+      "sources": [
+        "UNESCO World Heritage Centre — Historic City of Ahmadabad: https://whc.unesco.org/en/list/1551/",
+        "Ahmedabad Municipal Corporation Heritage Portal: https://heritage.ahmedabadcity.gov.in/",
+        "Gujarat Tourism: https://www.gujarattourism.com/"
+      ],
+      "image_caption_en": "Teen Darwaza, the historic gateway with three arches built in 1430 as the entrance to Bhadra Fort.",
+      "image_caption_gu": "ત્રણ દરવાજા, ૧૪૩૦માં ભદ્ર કિલ્લા ના પ્રવેશ તરીકે બંધાયેલ ત્રણ ચાપોવાળું ઐતિહાસિક દરવાજા."
+    },
+    {
+      "slug": "bhadra-fort",
+      "name_en": "Bhadra Fort",
+      "name_gu": "ભદ્ર કિલ્લો",
+      "alt_names_en": [
+        "Bhadra Citadel",
+        "Ahmedabad Fort"
+      ],
+      "alt_names_gu": [
+        "ભદ્ર કિલ્લો",
+        "ભદ્ર દુર્ગ"
+      ],
+      "category": "urban-heritage",
+      "period_en": "1411 — founding of Ahmedabad, Gujarat Sultanate period",
+      "period_gu": "૧૪૧૧ — અમદાવાદની સ્થાપના, ગુજરાત સલ્તનત કાળ",
+      "short_intro_en": "Bhadra Fort is the citadel with which Sultan Ahmed Shah I founded Ahmedabad in 1411, and from which the walled historic city grew along the Sabarmati river.",
+      "short_intro_gu": "ભદ્ર કિલ્લો તે કિલ્લો છે જેમણે સુલ્તાન અહમદ શાહ I ૧૪૧૧માં અમદાવાદની સ્થાપના કરી, અને જેમાંથી સબરમતી નદી કિનારે કિલ્લાવાળું ઐતિહાસિક શહેર વિકસ્યું.",
+      "long_description_en": "Bhadra Fort is the citadel at the heart of Ahmedabad's story. When Sultan Ahmed Shah I founded the city in 1411 and made it the capital of the Gujarat Sultanate, the Bhadra citadel was his first act — the seat of power around which the young walled city took shape. UNESCO's description of the Historic City of Ahmadabad highlights the Bhadra citadel among the key Sultanate monuments, alongside the city walls and gates, numerous mosques and tombs, and important Hindu and Jain temples of later periods. The fort's walls and gates established the plan of the walled city: the Maidan esplanade, the Jama Masjid, the Teen Darwaza gateway and the surrounding pols and puras grew from this founding gesture. Over six centuries the fort passed through sultans, Mughals and the British era, and while much of the original Sultanate fabric has changed, the fort's layout and gate ensemble remain a defining feature of the old city. Today the Bhadra Fort area is a living civic space — part heritage monument, part everyday urban life — where the city's six centuries as a capital are still legible in its streets, gates and courtyards. For visitors, the fort is best experienced as the starting point of an old-city walk: its scale, its gates and its position at the head of the Maidan immediately convey how Ahmedabad was conceived as a planned royal capital.",
+      "long_description_gu": "ભદ્ર કિલ્લો અમદાવાદની વાતના હૃદયમાં એક કિલ્લો છે. જ્યારે સુલ્તાન અહમદ શાહ I એ ૧૪૧૧માં શહેરની સ્થાપના કરી અને તેને ગુજરાત સલ્તનતની રાજધાની બનાવી, ત્યારે ભદ્ર કિલ્લો તેમનો પહેલો કાર્ય હતો — સત્તાનું સ્થાન જેની આસપાસ જૂન કિલ્લાવાળું શહેર આકાર પામ્યું. UNESCO ના અમદાવાદના ઐતિહાસિક શહેરના વર્ણનમાં ભદ્ર કિલ્લો મુખ્ય સલ્તનત સ્મારકોમાંનો એક તરીકે ઉભાર્યો છે, શહેરની દીવાલો અને દરવાજા, ઘણી મસ્જિદો અને સમાધિઓ, અને પછીની અવસ્થાના મહત્વના હિંદુ અને જૈન મંદિરોની બાજુમાં. કિલ્લાની દીવાલો અને દરવાજાઓએ કિલ્લાવાળા શહેરની યોજના સ્થાપી: મૈદાન મૈદાન, જામા મસ્જિદ, ત્રણ દરવાજા દરવાજા અને આસપાસના પોલ્સ અને પુરા તેમની સ્થાપનાના ઇશારામાંથી વિકસ્યા. ષড્ષ્ઠ સદીઓમાં કિલ્લો સલ્તનતો, મુઘલો અને બ્રિટિશ યુગમાંથી પસાર થયો, અને જ્યારે મૂળ સલ્તનત વસ્ત્રમાંથી ઘણું બદલાયું છે, તો પણ કિલ્લાની યોજ (line truncated)",
+      "architectural_highlights_en": [
+        "The founding citadel of Ahmedabad (1411)",
+        "Walls and gates that established the walled city's plan",
+        "Position at the head of the Maidan esplanade",
+        "A living civic space blending heritage monument and everyday urban life",
+        "Highlighted by UNESCO among the key Sultanate monuments"
+      ],
+      "architectural_highlights_gu": [
+        "અમદાવાદની સ્થાપના કિલ્લો (૧૪૧૧)",
+        "દીવાલો અને દરવાજાઓ જેમણે કિલ્લાવાળા શહેરની યોજના સ્થાપી",
+        "મૈદાન મૈદાનના માથે સ્થાન",
+        "ઐતિહાસિક સ્મારક અને રોજિંદા શહેર જીવન મિશ્રિત એક જીવંત નાગરિક જગ્યા",
+        "UNESCO દ્વારા મુખ્ય સલ્તનત સ્મારકોમાંનો એક તરીકે ઉભાર્યો"
+      ],
+      "facts_en": [
+        "Bhadra Fort was the citadel with which Sultan Ahmed Shah I founded Ahmedabad in 1411.",
+        "UNESCO highlights it among the key Sultanate monuments of the Historic City.",
+        "The fort's walls and gates shaped the plan of the walled historic city.",
+        "It stood at the head of the Maidan esplanade beside the Jama Masjid and Teen Darwaza.",
+        "The city remained the capital of Gujarat for six centuries, up to the present."
+      ],
+      "facts_gu": [
+        "ભદ્ર કિલ્લો તે કિલ્લો હતો જેમણે સુલ્તાન અહમદ શાહ I ૧૪૧૧માં અમદાવાદની સ્થાપના કરી.",
+        "UNESCO તેને ઐતિહાસિક શહેરના મુખ્ય સલ્તનત સ્મારકોમાંનો એક તરીકે ઉભાર્યો છે.",
+        "કિલ્લાની દીવાલો અને દરવાજાઓએ કિલ્લાવાળા ઐતિહાસિક શહેરની યોજનાને આકાર આપ્યો.",
+        "તે જામા મસ્જિદ અને ત્રણ દરવાજા બાજુના મૈદાન મૈદાનના માથે ઉભો હતો.",
+        "શહેર ષড્ષ્ઠ સદીઓ સુધી ગુજરાતની રાજધાની રહેલું, આજ સુધી."
+      ],
+      "timeline": [
+        {
+          "year_en": "1411",
+          "year_gu": "૧૪૧૧",
+          "event_en": "Sultan Ahmed Shah I founds Ahmedabad and begins the Bhadra Fort citadel as the capital of the Gujarat Sultanate.",
+          "event_gu": "સુલ્તાન અહમદ શાહ I અમદાવાદની સ્થાપના કરે છે અને ગુજરાત સલ્તનતની રાજધાની તરીકે ભદ્ર કિલ્લો કિલ્લો શરૂ કરે છે."
+        },
+        {
+          "year_en": "1424",
+          "year_gu": "૧૪૨૪",
+          "event_en": "The Jama Masjid is commissioned beside the fort, shaping the Maidan esplanade.",
+          "event_gu": "કિલ્લા બાજુ જામા મસ્જિદ કરાવવામાં આવે છે, મૈદાન મૈદાનને આકાર આપે છે."
+        },
+        {
+          "year_en": "1430",
+          "year_gu": "૧૪૩૦",
+          "event_en": "Teen Darwaza is built as the ceremonial entrance to the fort.",
+          "event_gu": "ત્રણ દરવાજા કિલ્લા નો સમારોહ પ્રવેશદ્વાર તરીકે બંધાય છે."
+        },
+        {
+          "year_en": "2017",
+          "year_gu": "૨૦૧૭",
+          "event_en": "The Historic City of Ahmadabad is inscribed on the UNESCO World Heritage List.",
+          "event_gu": "અમદાવાદનું ઐતિહાસિક શહેર UNESCO વિશ્વધરોહર યાદીમાં સ્થાન મેળવે છે."
+        }
+      ],
+      "cultural_significance_en": "Bhadra Fort is the origin of Ahmedabad and a symbol of the city's six centuries as a capital. As a planned royal citadel, it set the pattern for the walled city — its gates, esplanade, mosque and surrounding pols — and it remains a living reminder that heritage here is not a frozen monument but a city still being lived in.",
+      "cultural_significance_gu": "ભદ્ર કિલ્લો અમદાવાદની ઉત્પત્તિ છે અને શહેરની ષড્ષ્ઠ સદીઓ રાજધાની હોવાનું પ્રતીક છે. એક નિયોજિત રાજकीય કિલ્લે તરીકે, તેણે કિલ્લાવાળા શહેર — તેના દરવાજા, મૈદાન, મસ્જિદ અને આસપાસના પોલ્સ — નું નમૂનું સ્થાપ્યું, અને તે એક જીવંત સ્મરણ રહેલું છે કે ઐતિહાસિક અહીં એક જમી સ્મારક નથી પરંતુ એક શહેર છે જેમાં હજી રહેવામાં આવી રહ્યું છે.",
+      "etiquette_en": "The fort area is a living civic space with restricted zones. Respect local signs and access restrictions, keep to public pathways, do not climb on heritage fabric, and be mindful of the daily life around you.",
+      "etiquette_gu": "કિલ્લો વિસ્તાર એક જીવંત નાગરિક જગ્યા છે સાથે પ્રતિબંધિત વિસ્તારો. સ્થાનિક સૂચનો અને પ્રવેશ મર્યાદાઓનો સન્માન કરો, જાહિર રસ્તાઓ પર રહો, ઐતિહાસિક વસ્ત્ર પર ચડો નહીં, અને આસપાસની રોજિંદા જીવન વિશે ધ્યાન રાખો.",
+      "visit_duration_min": null,
+      "narration_script_en": "Welcome to Bhadra Fort, the citadel at the heart of Ahmedabad's story. When Sultan Ahmed Shah I founded this city in 1411 and made it the capital of the Gujarat Sultanate, the Bhadra citadel was his first act — the seat of power around which the young walled city took shape. UNESCO highlights the fort among the key Sultanate monuments of the Historic City of Ahmadabad, inscribed on the World Heritage List in 2017. As you stand here, imagine the plan that grew from this founding gesture: the Maidan esplanade, the Jama Masjid commissioned in 1424, the Teen Darwaza gateway of 1430, and the surrounding pols and puras — gated traditional streets with characteristic bird feeders, public wells and religious institutions. Over six centuries the fort passed through sultans, Mughals and the British era, and the city remained the capital of Gujarat up to the present. Today the fort area is a living civic space — part heritage monument, part everyday urban life — and it makes an ideal starting point for an old-city walk, because its scale and gates immediately convey how Ahmedabad was conceived as a planned royal capital.",
+      "narration_script_gu": "ભદ્ર કિલ્લામાં આપનું સ્વાગત છે, અમદાવાદની વાતના હૃદયમાં એક કિલ્લો. જ્યારે સુલ્તાન અહમદ શાહ I એ ૧૪૧૧માં આ શહેરની સ્થાપના કરી અને તેને ગુજરાત સલ્તનતની રાજધાની બનાવી, ત્યારે ભદ્ર કિલ્લો તેમનો પહેલો કાર્ય હતો — સત્તાનું સ્થાન જેની આસપાસ જૂન કિલ્લાવાળું શહેર આકાર પામ્યું. UNESCO ને ૨૦૧૭માં વિશ્વધરોહર યાદીમાં અમદાવાદના ઐતિહાસિક શહેરને સ્થાન આપ્યું ત્યારે તેને મુખ્ય સલ્તનત સ્મારકોમાંનો એક તરીકે ઉભાર્યો. જેમ તમે અહીં ઉભા છો, તે સ્થાપનાના ઇશારામાંથી વિકસેલી યોજનાની કલ્પના કરો: મૈદાન મૈદાન, ૧૪૨૪માં કરાવેલી જામા મસ્જિદ, ૧૪૩૦નો ત્રણ દરવાજા દરવાજો, અને આસપાસના પોલ્સ અને પુરા — લાક્ષણિક પક્ષી ચારા, જાહિર કુંવા અને ધાર્મિક સંસ્થાઓ સાથેના દરવાજાવાળા પરંપરાગત રસ્તા. ષড્ષ્ઠ સદીઓમાં કિલ્લો સલ્તનતો, મુઘલો અને બ્રિટિશ યુગમાંથી પસાર થયો, અને શહેર ષড્ષ્ઠ સદીઓ સુધી ગુજરાતની (line truncated)",
+      "sources": [
+        "UNESCO World Heritage Centre — Historic City of Ahmadabad: https://whc.unesco.org/en/list/1551/",
+        "Ahmedabad Municipal Corporation Heritage Portal: https://heritage.ahmedabadcity.gov.in/",
+        "Gujarat Tourism: https://www.gujarattourism.com/"
+      ],
+      "image_caption_en": "Bhadra Fort, the historic citadel with which Sultan Ahmed Shah I founded Ahmedabad in 1411.",
+      "image_caption_gu": "ભદ્ર કિલ્લો, ઐતિહાસિક કિલ્લો જેમણે સુલ્તાન અહમદ શાહ I ૧૪૧૧માં અમદાવાદની સ્થાપના કરી."
+    },
+    {
+      "slug": "sabarmati-ashram",
+      "name_en": "Sabarmati Ashram",
+      "name_gu": "સાબરમતી આશ્રમ",
+      "alt_names_en": [
+        "Gandhi Ashram"
+      ],
+      "alt_names_gu": [
+        "સાબરમતી આશ્રમ",
+        "ગાંધી આશ્રમ"
+      ],
+      "category": "freedom-movement",
+      "period_en": "1917 — founded by Mahatma Gandhi",
+      "period_gu": "૧૯૧૭ — મહાત્મા ગાંધી દ્વારા સ્થાપિત",
+      "short_intro_en": "Sabarmati Ashram is the ashram Mahatma Gandhi founded in 1917 on the banks of the Sabarmati river, from which some of the freedom movement's most important campaigns were launched.",
+      "short_intro_gu": "સાબરમતી આશ્રમ તે આશ્રમ છે જેમણે મહાત્મા ગાંધી ૧૯૧૭માં સબરમતી નદીના કિનારે સ્થાપ્યો, જેમાંથી સ્વાતંત્ર્ય ચળવળના કેટલાક મહત્વના અભિયાનો શરૂ થયા.",
+      "long_description_en": "Sabarmati Ashram, also known as Gandhi Ashram, was founded by Mahatma Gandhi in 1917 on the eastern bank of the Sabarmati river. It became the place where Gandhi developed and practised his experiments with truth and village reconstruction, and it served as a base for some of the most important campaigns of India's freedom movement. The most famous of these was the Salt March, also called the Dandi March: on 12 March 1930, Gandhi and a small group of volunteers set out from the ashram on a walk of about 24 miles (roughly 386 kilometres) to the coastal village of Dandi, to protest the British salt tax by making salt from seawater. The march became a defining moment of the freedom movement and drew international attention to India's struggle. Within the ashram, Gandhi lived and worked among spinning wheels, hand-looms, books and simple furnishings, developing ideas of self-reliance and community living that he intended for rural India. Today Sabarmati Ashram is a heritage and museum site preserving Gandhi's residence — known as Kunwarji ni Was — along with his belongings, photographs and records of the ashram's years. It remains a place of quiet reflection, education and pilgrimage, drawing students, tourists and residents who come to walk the same paths and remember the years when Ahmedabad was the workshop of a movement that would shape a nation. Visitors should keep their voices low, follow museum rules, and respect the reflective character of the place.",
+      "long_description_gu": "સાબરમતી આશ્રમ, જે ગાંધી આશ્રમ તરીકે પણ ઓળખાય છે, મહાત્મા ગાંધી દ્વારા ૧૯૧૭માં સબરમતી નદીના પૂર્વી કિનારે સ્થાપવામાં આવ્યો હતો. તે એવું સ્થળ બન્યું જ્યાં ગાંધીએ સત્ય અને ગ્રામીય પુનર્નિર્માણના તેના પ્રયોગો વિકસાવ્યા અને અભ્યાસ કર્યા, અને તે ભારતની સ્વાતંત્ર્ય ચળવળના કેટલાક મહત્વના અભિયાનો માટે એક આધાર તરીકે સેવા આપ્યો. તેમાંનો સૌથી પ્રખ્યાત મીઠું માર્શ હતો, જેમને દંડી માર્શ પણ કહેવામાં આવે છે: ૧૨ માર્ચ ૧૯૩૦ ના રોજ, ગાંધી અને સ્વયંસેવકોના એક નાના સમૂહે આશ્રમથી નિકળ્યા એક સબરમતી નદી તરફની યાત્રા લગભગ ૨૪ માઇલ (લગભગ ૩૮૬ કિલોમીટર) દંડીના તટીય ગામ તરફ, બ્રિટિશ મીઠા કર વિરોધ કરવા માટે સમુદ્રી પાણીથી મીઠું બનાવીને. માર્શ સ્વાતંત્ર્ય ચળવળનો એક વ્યાખ્યાયિત ક્ષણ બન્યો અને ભારતના સંઘર્ષ પર આંતરરાષ્ટ્રીય ધ્યાન દોર્યું. આશ્રમમાં, ગાંધી સુઈ વીલ, હાથ-લૂમ, પુસ્તકો અને સ (line truncated)",
+      "architectural_highlights_en": [
+        "Gandhi's residence at the ashram, known as Kunwarji ni Was",
+        "Spinning wheels, hand-looms and simple furnishings of the ashram life",
+        "The Salt March (Dandi March) departure point of 12 March 1930",
+        "A riverside setting on the banks of the Sabarmati",
+        "A heritage and museum site preserving the ashram's years"
+      ],
+      "architectural_highlights_gu": [
+        "આશ્રમમાં ગાંધીનું નિવાસસ્થાન, Kunwarji ni Was તરીકે ઓળખાય છે",
+        "આશ્રમ જીવનની સુઈ વીલ, હાથ-લૂમ અને સરળ સજાવટી",
+        "મીઠું માર્શ (દંડી માર્શ) પ્રસ્થાન બિંદુ ૧૨ માર્ચ ૧૯૩૦",
+        "સબરમતી નદીના કિનારે એક નદી-કિનારે સ્થાન",
+        "આશ્રમના વર્ષો સંઘર્ષ કરતું એક ઐતિહાસિક અને સંગ્રહાલય સ્થળ"
+      ],
+      "facts_en": [
+        "Sabarmati Ashram was founded by Mahatma Gandhi in 1917 on the banks of the Sabarmati river.",
+        "It served as a base for some of the freedom movement's most important campaigns.",
+        "The Salt March (Dandi March) set out from the ashram on 12 March 1930.",
+        "The march covered about 24 miles (roughly 386 km) to the coastal village of Dandi.",
+        "Today it is a heritage and museum site preserving Gandhi's residence, Kunwarji ni Was."
+      ],
+      "facts_gu": [
+        "સાબરમતી આશ્રમ મહાત્મા ગાંધી દ્વારા ૧૯૧૭માં સબરમતી નદીના કિનારે સ્થાપવામાં આવ્યો હતો.",
+        "તે સ્વાતંત્ર્ય ચળવળના કેટલાક મહત્વના અભિયાનો માટે એક આધાર તરીકે સેવા આપ્યો.",
+        "મીઠું માર્શ (દંડી માર્શ) આશ્રમથી ૧૨ માર્ચ ૧૯૩૦ ના રોજ નિકળ્યો.",
+        "માર્શ લગભગ ૨૪ માઇલ (લગભગ ૩૮૬ કિમી) દંડીના તટીય ગામ સુધી ગયો.",
+        "આજે તે એક ઐતિહાસિક અને સંગ્રહાલય સ્થળ છે જે ગાંધીના નિવાસસ્થાન, Kunwarji ni Was ને સંઘર્ષ કરે છે."
+      ],
+      "timeline": [
+        {
+          "year_en": "1917",
+          "year_gu": "૧૯૧૭",
+          "event_en": "Mahatma Gandhi founds Sabarmati Ashram on the banks of the Sabarmati river.",
+          "event_gu": "મહાત્મા ગાંધી સબરમતી નદીના કિનારે સાબરમતી આશ્રમની સ્થાપના કરે છે."
+        },
+        {
+          "year_en": "1917–1930",
+          "year_gu": "૧૯૧૭–૧૯૩૦",
+          "event_en": "Gandhi lives and works at the ashram (with interruptions), developing ideas of self-reliance and community living.",
+          "event_gu": "ગાંધી આશ્રમમાં રહે છે અને કામ કરે છે (વિરામ સાથે), સ્વ-નિર્ભરતા અને સામુદાયિક જીવનના વિચારો વિકસાવે છે."
+        },
+        {
+          "year_en": "12 March 1930",
+          "year_gu": "૧૨ માર્ચ ૧૯૩૦",
+          "event_en": "The Salt March (Dandi March) sets out from the ashram toward Dandi.",
+          "event_gu": "મીઠું માર્શ (દંડી માર્શ) આશ્રમથી દંડી તરફ નિકળે છે."
+        },
+        {
+          "year_en": "Today",
+          "year_gu": "આજે",
+          "event_en": "The ashram is a heritage and museum site preserving Gandhi's residence and the movement's history.",
+          "event_gu": "આશ્રમ એક ઐતિહાસિક અને સંગ્રહાલય સ્થળ છે જે ગાંધીના નિવાસસ્થાન અને ચળવળના ઇતિહાસને સંઘર્ષ કરે છે."
+        }
+      ],
+      "cultural_significance_en": "Sabarmati Ashram is one of the most important sites of India's freedom movement and of Gandhi's lifelong experiments with simple, self-reliant community living. From here came campaigns — above all the Salt March — that shaped a nation, and the ashram remains a place where visitors reflect on non-violence, sustainability and the power of example.",
+      "cultural_significance_gu": "સાબરમતી આશ્રમ ભારતની સ્વાતંત્ર્ય ચળવળ અને ગાંધીના આયુષ્યભરના સરળ, સ્વ-નિર્ભર સામુદાયિક જીવનના પ્રયોગોમાંના સૌથી મહત્વના સ્થળોમાંનો એક છે. અહીંથી અભિયાનો આવ્યા — સૌથી મોટો મીઠું માર્શ — જેમણે એક રાષ્ટ્રને આકાર આપ્યો, અને આશ્રમ એવું સ્થળ રહેલું છે જ્યાં મુલાકાતીઓ અહિંસા, ટકાઉપણું અને ઉદાહરણની શક્તિ પર ચિંતન કરે છે.",
+      "etiquette_en": "The ashram is a heritage and reflective site. Keep your voice low, follow museum rules and signage, respect quiet areas and prayer spaces, and do not touch exhibits. Photography may be restricted indoors — follow local signs.",
+      "etiquette_gu": "આશ્રમ એક ઐતિહાસિક અને ચિંતનમય સ્થળ છે. ઓછો બોલો, સંગ્રહાલય નિયમો અને સાઇનેજનું પાલન કરો, શાંત વિસ્તારો અને પ્રાર્થના સ્થળોનો સન્માન કરો, અને પ્રદર્શનોને સ્પર્શ કરો નહીં. ફોટોગ્રાફી અંદર પ્રતિબંધિત હોઈ શકે છે — સ્થાનિક સૂચનોનું પાલન કરો.",
+      "visit_duration_min": null,
+      "narration_script_en": "Welcome to Sabarmati Ashram, the ashram Mahatma Gandhi founded in 1917 on the banks of the Sabarmati river. As you walk these paths, remember that this was the workshop of a movement that would shape a nation. Gandhi lived and worked here, developing his experiments with truth and village reconstruction, surrounded by spinning wheels, hand-looms and simple furnishings. From this ashram came some of the freedom movement's most important campaigns — above all the Salt March, also called the Dandi March. On 12 March 1930, Gandhi and a small group of volunteers set out from here on a walk of about 24 miles to the coastal village of Dandi, to protest the British salt tax by making salt from seawater. That march became a defining moment of the freedom movement and drew the world's attention to India's struggle. Today the ashram is a heritage and museum site preserving Gandhi's residence, known as Kunwarji ni Was, along with his belongings and the records of these years. Please keep your voice low and respect the quiet, reflective character of this place.",
+      "narration_script_gu": "સાબરમતી આશ્રમમાં આપનું સ્વાગત છે, તે આશ્રમ જેમણે મહાત્મા ગાંધી ૧૯૧૭માં સબરમતી નદીના કિનારે સ્થાપ્યો. જેમ તમે આ રસ્તાઓ પર ચાલો છો, યાદ રાખો કે આ એક ચળવળની કારખાના હતી જેમણે એક રાષ્ટ્રને આકાર આપ્યો. ગાંધી અહીં રહેતા અને કામ કરતા, સત્ય અને ગ્રામીય પુનર્નિર્માણના તેના પ્રયોગો વિકસાવ્યા, સુઈ વીલ, હાથ-લૂમ અને સરળ સજાવટીથી ઘેરાયેલા. આ આશ્રમથી સ્વાતંત્ર્ય ચળવળના કેટલાક મહત્વના અભિયાનો આવ્યા — સૌથી મોટો મીઠું માર્શ, જેમને દંડી માર્શ પણ કહેવામાં આવે છે. ૧૨ માર્ચ ૧૯૩૦ ના રોજ, ગાંધી અને સ્વયંસેવકોના એક નાના સમૂહે અહીંથી એક યાત્રા નિકળી લગભગ ૨૪ માઇલ દંડીના તટીય ગામ સુધી, બ્રિટિશ મીઠા કર વિરોધ કરવા માટે સમુદ્રી પાણીથી મીઠું બનાવીને. તે માર્શ સ્વાતંત્ર્ય ચળવળનો એક વ્યાખ્યાયિત ક્ષણ બન્યો અને વિશ્વનું ધ્યાન ભારતના સંઘર્ષ તરફ દોર્યું. આજે આશ્રમ એક ઐતિહાસિક અને સંગ્રહાલય સ્થળ (line truncated)",
+      "sources": [
+        "UNESCO World Heritage Centre — Historic City of Ahmadabad: https://whc.unesco.org/en/list/1551/",
+        "Sabarmati Ashram (official site): https://www.sabarmatiashram.org/",
+        "Ahmedabad Municipal Corporation Heritage Portal: https://heritage.ahmedabadcity.gov.in/"
+      ],
+      "image_caption_en": "Sabarmati Ashram, the historic ashram building where Mahatma Gandhi lived and worked from 1917.",
+      "image_caption_gu": "સાબરમતી આશ્રમ, ઐતિહાસિક આશ્રમ ઈમારત જ્યાં મહાત્મા ગાંધી ૧૯૧૭ થી રહેતા અને કામ કરતા."
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+# Config package for Amdavad Heritage Trails backend.

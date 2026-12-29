@@ -1,0 +1,45 @@
+# ---- Python / Django ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.sqlite3
+backend/dev.sqlite3
+backend/staticfiles/
+
+# ---- Secrets & local credentials (never commit) ----
+backend/.env
+.env
+.env.local
+.env.*
+!.env.example
+DATABASE_CREDENTIALS.md
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ---- Python virtualenvs & generated media ----
+.venv/
+venv/
+backend/media/
+
+# ---- Node / frontend ----
+node_modules/
+frontend/dist/
+frontend/.tsc-node/
+*.tsbuildinfo
+
+# ---- Build / test artifacts ----
+frontend/test-results/
+frontend/playwright-report/
+frontend/coverage/
+
+# ---- Local working data ----
+_attachments_raw/
+
+# ---- Editor / OS ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp

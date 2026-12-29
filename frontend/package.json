@@ -1,0 +1,37 @@
+{
+  "name": "ahmedabad-heritage-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Amdavad Heritage Trails — bilingual offline-first heritage walking PWA for Ahmedabad.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "lint": "tsc -b",
+    "test": "vitest run",
+    "test:e2e": "node tests/e2e/offline.mjs",
+    "test:admin": "node tests/e2e/admin.mjs",
+    "test:pages": "node tests/e2e/pages.mjs",
+    "test:newadmin": "node tests/e2e/newadmin.mjs"
+  },
+  "dependencies": {
+    "@fontsource/fraunces": "^5.2.5",
+    "@fontsource/inter": "^5.2.5",
+    "@fontsource/noto-sans-gujarati": "^5.2.5",
+    "dexie": "^4.0.11",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-router-dom": "^7.6.2"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "@vitejs/plugin-react": "^4.6.0",
+    "playwright-core": "^1.66.1",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vite-plugin-pwa": "^0.21.2",
+    "vitest": "^3.2.4"
+  }
+}
