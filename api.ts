@@ -1,3 +1,4 @@
+import crypto from "node:crypto";
 import { Hono } from "hono";
 import { cors } from "hono/cors";
 import { Pool } from "pg";
@@ -31,12 +32,72 @@ const realtime = process.env.NEON_REALTIME_SECRET
     })
   : null;
 
+const JWT_SECRET =
+  process.env.NEON_REALTIME_SECRET ||
+  process.env.DJANGO_SECRET_KEY ||
+  "aheritage-neon-jwt-secret";
+
 function mediaUrl(path: string | null): string | null {
   if (!path) return null;
   if (path.startsWith("http://") || path.startsWith("https://") || path.startsWith("/")) {
     return path;
   }
   return `/media/${path}`;
+}
+
+function verifyDjangoPassword(password: string, encoded: string): boolean {
+  const parts = encoded.split("$");
+  if (parts.length !== 4 || parts[0] !== "pbkdf2_sha256") return false;
+  const iterations = Number(parts[1]);
+  const salt = parts[2];
+  const expected = parts[3];
+  const derived = crypto.pbkdf2Sync(password, salt, iterations, 32, "sha256").toString("base64");
+  return crypto.timingSafeEqual(Buffer.from(derived), Buffer.from(expected));
+}
+
+function b64url(input: Buffer | string): string {
+  return Buffer.from(input)
+    .toString("base64")
+    .replace(/=/g, "")
+    .replace(/\+/g, "-")
+    .replace(/\//g, "_");
+}
+
+function signJwt(payload: Record<string, unknown>, ttlSec: number): string {
+  const header = b64url(JSON.stringify({ alg: "HS256", typ: "JWT" }));
+  const now = Math.floor(Date.now() / 1000);
+  const body = b64url(JSON.stringify({ ...payload, iat: now, exp: now + ttlSec }));
+  const sig = b64url(crypto.createHmac("sha256", JWT_SECRET).update(`${header}.${body}`).digest());
+  return `${header}.${body}.${sig}`;
+}
+
+function verifyJwt(token: string): Record<string, unknown> | null {
+  const parts = token.split(".");
+  if (parts.length !== 3) return null;
+  const [header, body, sig] = parts;
+  const expected = b64url(crypto.createHmac("sha256", JWT_SECRET).update(`${header}.${body}`).digest());
+  if (sig !== expected) return null;
+  try {
+    const parsed = JSON.parse(Buffer.from(body, "base64url").toString("utf8")) as Record<string, unknown>;
+    if (typeof parsed.exp === "number" && parsed.exp < Math.floor(Date.now() / 1000)) return null;
+    return parsed;
+  } catch {
+    return null;
+  }
+}
+
+async function requireAuth(authHeader: string | undefined) {
+  if (!authHeader?.startsWith("Bearer ")) return null;
+  const payload = verifyJwt(authHeader.slice(7));
+  if (!payload || typeof payload.user_id !== "number") return null;
+  const { rows } = await pool.query(
+    `SELECT u.id, u.username, u.is_superuser, a.id AS author_id, a.role, a.name
+     FROM auth_user u
+     LEFT JOIN trails_author a ON a.user_id = u.id
+     WHERE u.id = $1 AND u.is_active = true LIMIT 1`,
+    [payload.user_id],
+  );
+  return rows[0] || null;
 }
 
 const app = new Hono();
@@ -50,12 +111,32 @@ app.get("/", (c) =>
       "/api/landmarks/",
       "/api/trails/",
       "/api/search/?q=",
+      "/media/*",
       "/api/storage/list",
       "/api/ai/models",
       "/api/realtime/trails",
     ],
   }),
 );
+
+// ---- Media streaming from Neon Object Storage (/media/*) ----
+app.get("/media/*", async (c) => {
+  const reqPath = new URL(c.req.url).pathname.replace(/^\/+/, "");
+  try {
+    const obj = await s3.send(new GetObjectCommand({ Bucket: BUCKET, Key: reqPath }));
+    if (!obj.Body) return c.json({ detail: "Not found" }, 404);
+    const bytes = await obj.Body.transformToByteArray();
+    return new Response(Buffer.from(bytes), {
+      status: 200,
+      headers: {
+        "Content-Type": obj.ContentType || "application/octet-stream",
+        "Cache-Control": "public, max-age=31536000, immutable",
+      },
+    });
+  } catch {
+    return c.json({ detail: "Media not found" }, 404);
+  }
+});
 
 // ---- 1. Health check across all wired Neon services ----
 app.get("/api/health", async (c) => {
@@ -102,6 +183,7 @@ app.get("/api/landmarks/", async (c) => {
   return c.json(
     rows.map((r) => ({
       ...r,
+      id: Number(r.id),
       photo_url: mediaUrl(r.photo_webp || r.photo),
       narration_audio_en_url: mediaUrl(r.narration_audio_en),
       narration_audio_gu_url: mediaUrl(r.narration_audio_gu),
@@ -125,6 +207,7 @@ app.get("/api/landmarks/:slug/", async (c) => {
   );
   return c.json({
     ...r,
+    id: Number(r.id),
     photo_url: mediaUrl(r.photo_webp || r.photo),
     narration_audio_en_url: mediaUrl(r.narration_audio_en),
     narration_audio_gu_url: mediaUrl(r.narration_audio_gu),
@@ -162,11 +245,50 @@ app.get("/api/trails/", async (c) => {
   return c.json(
     rows.map((r) => ({
       ...r,
+      id: Number(r.id),
       distance_km: r.distance_km !== null ? Number(r.distance_km) : null,
       cover_image_url: mediaUrl(r.cover_photo),
     })),
   );
 });
+
+async function buildTrailDetail(trailRow: Record<string, unknown>) {
+  const stopsRes = await pool.query(
+    `SELECT s.*, l.slug AS landmark_slug,
+       COALESCE(s.photo_webp, s.photo, l.photo_webp, l.photo) AS resolved_photo
+     FROM trails_stop s
+     LEFT JOIN trails_landmark l ON l.id = s.landmark_id
+     WHERE s.trail_id = $1
+     ORDER BY s.sequence`,
+    [trailRow.id],
+  );
+  const stopIds = stopsRes.rows.map((s) => s.id);
+  const narrMap = new Map<number, unknown[]>();
+  if (stopIds.length) {
+    const narrRes = await pool.query(
+      `SELECT * FROM trails_narration WHERE stop_id = ANY($1::int[]) ORDER BY language`,
+      [stopIds],
+    );
+    for (const n of narrRes.rows) {
+      const list = narrMap.get(Number(n.stop_id)) || [];
+      list.push({ ...n, id: Number(n.id), audio_url: mediaUrl(n.audio) });
+      narrMap.set(Number(n.stop_id), list);
+    }
+  }
+  return {
+    ...trailRow,
+    id: Number(trailRow.id),
+    distance_km: trailRow.distance_km !== null ? Number(trailRow.distance_km) : null,
+    cover_image_url: mediaUrl((trailRow.cover_photo as string | null) ?? null),
+    stops: stopsRes.rows.map((s) => ({
+      ...s,
+      id: Number(s.id),
+      trail_slug: trailRow.slug,
+      image_url: mediaUrl(s.resolved_photo),
+      narrations: narrMap.get(Number(s.id)) || [],
+    })),
+  };
+}
 
 app.get("/api/trails/:slug/", async (c) => {
   const slug = c.req.param("slug");
@@ -178,42 +300,7 @@ app.get("/api/trails/:slug/", async (c) => {
     [slug],
   );
   if (!trailRes.rows.length) return c.json({ detail: "Not found." }, 404);
-  const t = trailRes.rows[0];
-
-  const stopsRes = await pool.query(
-    `SELECT s.*, l.slug AS landmark_slug,
-       COALESCE(s.photo_webp, s.photo, l.photo_webp, l.photo) AS resolved_photo
-     FROM trails_stop s
-     LEFT JOIN trails_landmark l ON l.id = s.landmark_id
-     WHERE s.trail_id = $1
-     ORDER BY s.sequence`,
-    [t.id],
-  );
-  const stopIds = stopsRes.rows.map((s) => s.id);
-  const narrMap = new Map<number, unknown[]>();
-  if (stopIds.length) {
-    const narrRes = await pool.query(
-      `SELECT * FROM trails_narration WHERE stop_id = ANY($1::int[]) ORDER BY language`,
-      [stopIds],
-    );
-    for (const n of narrRes.rows) {
-      const list = narrMap.get(n.stop_id) || [];
-      list.push({ ...n, audio_url: mediaUrl(n.audio) });
-      narrMap.set(n.stop_id, list);
-    }
-  }
-
-  return c.json({
-    ...t,
-    distance_km: t.distance_km !== null ? Number(t.distance_km) : null,
-    cover_image_url: mediaUrl(t.cover_photo),
-    stops: stopsRes.rows.map((s) => ({
-      ...s,
-      trail_slug: t.slug,
-      image_url: mediaUrl(s.resolved_photo),
-      narrations: narrMap.get(s.id) || [],
-    })),
-  });
+  return c.json(await buildTrailDetail(trailRes.rows[0]));
 });
 
 app.get("/api/trails/:slug/manifest/", async (c) => {
@@ -239,28 +326,41 @@ app.get("/api/trails/:slug/manifest/", async (c) => {
 // ---- 4. Search & Feedback ----
 app.get("/api/search/", async (c) => {
   const q = (c.req.query("q") || "").trim();
-  if (!q) return c.json({ landmarks: [], trails: [] });
+  if (!q) return c.json({ landmarks: [], stops: [] });
   const like = `%${q}%`;
-  const [landmarks, trails] = await Promise.all([
+  const [landmarks, stops] = await Promise.all([
     pool.query(
-      `SELECT id, slug, name_en, name_gu, category, period_en, period_gu, short_intro_en, short_intro_gu,
-              COALESCE(photo_webp, photo) AS photo_path
+      `SELECT *, COALESCE(photo_webp, photo) AS photo_path
        FROM trails_landmark
-       WHERE name_en ILIKE $1 OR name_gu ILIKE $1 OR short_intro_en ILIKE $1
+       WHERE name_en ILIKE $1 OR name_gu ILIKE $1 OR short_intro_en ILIKE $1 OR short_intro_gu ILIKE $1
        ORDER BY name_en LIMIT 20`,
       [like],
     ),
     pool.query(
-      `SELECT id, slug, title_en, title_gu, category, difficulty, description_en, description_gu
-       FROM trails_trail
-       WHERE status = 'published' AND (title_en ILIKE $1 OR title_gu ILIKE $1 OR description_en ILIKE $1)
-       ORDER BY title_en LIMIT 20`,
+      `SELECT s.*, t.slug AS trail_slug, l.slug AS landmark_slug,
+              COALESCE(s.photo_webp, s.photo, l.photo_webp, l.photo) AS resolved_photo
+       FROM trails_stop s
+       JOIN trails_trail t ON t.id = s.trail_id
+       LEFT JOIN trails_landmark l ON l.id = s.landmark_id
+       WHERE t.status = 'published'
+         AND (s.name_en ILIKE $1 OR s.name_gu ILIKE $1 OR s.description_en ILIKE $1 OR s.description_gu ILIKE $1)
+       ORDER BY s.name_en LIMIT 20`,
       [like],
     ),
   ]);
   return c.json({
-    landmarks: landmarks.rows.map((r) => ({ ...r, photo_url: mediaUrl(r.photo_path) })),
-    trails: trails.rows,
+    landmarks: landmarks.rows.map((r) => ({
+      ...r,
+      id: Number(r.id),
+      photo_url: mediaUrl(r.photo_path),
+      trails: [],
+    })),
+    stops: stops.rows.map((s) => ({
+      ...s,
+      id: Number(s.id),
+      image_url: mediaUrl(s.resolved_photo),
+      narrations: [],
+    })),
   });
 });
 
@@ -288,9 +388,183 @@ app.post("/api/feedback/", async (c) => {
   return c.json(rows[0], 201);
 });
 
-// ---- 5. Neon Object Storage (S3-compatible) ----
+// ---- 5. Auth (JWT compatible with Django SimpleJWT login shape) ----
+app.post("/api/auth/login/", async (c) => {
+  const { username, password } = await c.req.json<{ username: string; password: string }>();
+  if (!username || !password) return c.json({ detail: "Username and password required." }, 400);
+  const { rows } = await pool.query(
+    `SELECT id, username, password, is_active FROM auth_user WHERE username = $1 LIMIT 1`,
+    [username],
+  );
+  const user = rows[0];
+  if (!user || !user.is_active || !verifyDjangoPassword(password, user.password)) {
+    return c.json({ detail: "No active account found with the given credentials" }, 401);
+  }
+  const userId = Number(user.id);
+  return c.json({
+    access: signJwt({ user_id: userId, type: "access" }, 60 * 60 * 24),
+    refresh: signJwt({ user_id: userId, type: "refresh" }, 60 * 60 * 24 * 7),
+  });
+});
+
+app.post("/api/auth/token/refresh/", async (c) => {
+  const { refresh } = await c.req.json<{ refresh: string }>();
+  const payload = refresh ? verifyJwt(refresh) : null;
+  if (!payload || payload.type !== "refresh" || typeof payload.user_id !== "number") {
+    return c.json({ detail: "Token is invalid or expired" }, 401);
+  }
+  return c.json({ access: signJwt({ user_id: payload.user_id, type: "access" }, 60 * 60 * 24) });
+});
+
+// ---- 6. Admin endpoints (JWT-protected) ----
+app.get("/api/admin/dashboard/", async (c) => {
+  const user = await requireAuth(c.req.header("Authorization"));
+  if (!user) return c.json({ detail: "Authentication credentials were not provided." }, 401);
+
+  const [trailsCount, stopsCount, landmarksCount, narrStats, verStats, readyRows, recent] =
+    await Promise.all([
+      pool.query(
+        `SELECT count(*)::int AS total,
+                count(*) FILTER (WHERE status='published')::int AS published,
+                count(*) FILTER (WHERE status='draft')::int AS draft
+         FROM trails_trail`,
+      ),
+      pool.query(`SELECT count(*)::int AS total, count(*) FILTER (WHERE verification_status!='field_verified')::int AS unverified FROM trails_stop`),
+      pool.query(`SELECT count(*)::int AS total FROM trails_landmark`),
+      pool.query(
+        `SELECT language,
+                count(*)::int AS total,
+                count(*) FILTER (WHERE recording_status IN ('recorded','uploaded'))::int AS recorded,
+                count(*) FILTER (WHERE source='synthetic_placeholder')::int AS synthetic_placeholder,
+                count(*) FILTER (WHERE review_status='pending')::int AS pending_reviews
+         FROM trails_narration GROUP BY language`,
+      ),
+      pool.query(`SELECT verification_status, count(*)::int AS c FROM trails_stop GROUP BY verification_status`),
+      pool.query(`SELECT status, category FROM trails_submissionreadinessitem`),
+      pool.query(`SELECT slug, title_en, status, current_version, updated_at FROM trails_trail ORDER BY updated_at DESC LIMIT 5`),
+    ]);
+
+  const audioByLang: Record<string, { total: number; recorded: number; synthetic_placeholder: number }> = {
+    en: { total: 0, recorded: 0, synthetic_placeholder: 0 },
+    gu: { total: 0, recorded: 0, synthetic_placeholder: 0 },
+  };
+  let audioRecorded = 0;
+  let audioPending = 0;
+  let pendingReviews = 0;
+  for (const r of narrStats.rows) {
+    audioByLang[r.language] = {
+      total: r.total,
+      recorded: r.recorded,
+      synthetic_placeholder: r.synthetic_placeholder,
+    };
+    audioRecorded += r.recorded;
+    audioPending += r.total - r.recorded;
+    pendingReviews += r.pending_reviews;
+  }
+
+  const verBreakdown: Record<string, number> = {};
+  for (const r of verStats.rows) verBreakdown[r.verification_status] = r.c;
+
+  const readyByStatus: Record<string, number> = {};
+  const readyByCatMap = new Map<string, number>();
+  for (const r of readyRows.rows) {
+    readyByStatus[r.status] = (readyByStatus[r.status] || 0) + 1;
+    readyByCatMap.set(r.category, (readyByCatMap.get(r.category) || 0) + 1);
+  }
+
+  return c.json({
+    total_trails: trailsCount.rows[0].total,
+    published_trails: trailsCount.rows[0].published,
+    draft_trails: trailsCount.rows[0].draft,
+    total_stops: stopsCount.rows[0].total,
+    total_landmarks: landmarksCount.rows[0].total,
+    audio_recorded: audioRecorded,
+    audio_pending: audioPending,
+    unverified_stops: stopsCount.rows[0].unverified,
+    pending_narration_reviews: pendingReviews,
+    verification_breakdown: verBreakdown,
+    audio_by_language: audioByLang,
+    submission_readiness: {
+      total: readyRows.rows.length,
+      by_status: readyByStatus,
+      by_category: Array.from(readyByCatMap.entries()).map(([category, count]) => ({ category, count })),
+    },
+    recently_updated: recent.rows,
+  });
+});
+
+app.get("/api/admin/trails/", async (c) => {
+  const user = await requireAuth(c.req.header("Authorization"));
+  if (!user) return c.json({ detail: "Unauthorized" }, 401);
+  const { rows } = await pool.query(
+    `SELECT t.*, l.name_en AS cover_landmark_name, COALESCE(l.photo_webp, l.photo) AS cover_photo,
+       (SELECT count(*)::int FROM trails_stop s WHERE s.trail_id = t.id) AS stops_count
+     FROM trails_trail t
+     LEFT JOIN trails_landmark l ON l.id = t.cover_landmark_id
+     ORDER BY t.title_en`,
+  );
+  return c.json(
+    rows.map((r) => ({
+      ...r,
+      id: Number(r.id),
+      distance_km: r.distance_km !== null ? Number(r.distance_km) : null,
+      cover_image_url: mediaUrl(r.cover_photo),
+    })),
+  );
+});
+
+app.get("/api/admin/trails/:id/", async (c) => {
+  const user = await requireAuth(c.req.header("Authorization"));
+  if (!user) return c.json({ detail: "Unauthorized" }, 401);
+  const idOrSlug = c.req.param("id");
+  const isNum = /^\d+$/.test(idOrSlug);
+  const { rows } = await pool.query(
+    `SELECT t.*, l.name_en AS cover_landmark_name, COALESCE(l.photo_webp, l.photo) AS cover_photo
+     FROM trails_trail t
+     LEFT JOIN trails_landmark l ON l.id = t.cover_landmark_id
+     WHERE ${isNum ? "t.id = $1" : "t.slug = $1"} LIMIT 1`,
+    [isNum ? Number(idOrSlug) : idOrSlug],
+  );
+  if (!rows.length) return c.json({ detail: "Not found." }, 404);
+  return c.json(await buildTrailDetail(rows[0]));
+});
+
+app.get("/api/admin/readiness/", async (c) => {
+  const user = await requireAuth(c.req.header("Authorization"));
+  if (!user) return c.json({ detail: "Unauthorized" }, 401);
+  const { rows } = await pool.query(`SELECT * FROM trails_submissionreadinessitem ORDER BY id`);
+  return c.json(rows.map((r) => ({ ...r, id: Number(r.id) })));
+});
+
+app.patch("/api/admin/readiness/:id/", async (c) => {
+  const user = await requireAuth(c.req.header("Authorization"));
+  if (!user) return c.json({ detail: "Unauthorized" }, 401);
+  const id = Number(c.req.param("id"));
+  const body = await c.req.json<Record<string, unknown>>();
+  const { rows } = await pool.query(
+    `UPDATE trails_submissionreadinessitem
+     SET status = COALESCE($1, status),
+         evidence_type = COALESCE($2, evidence_type),
+         evidence = COALESCE($3, evidence),
+         reviewer = COALESCE($4, reviewer),
+         updated_at = NOW()
+     WHERE id = $5 RETURNING *`,
+    [body.status ?? null, body.evidence_type ?? null, body.evidence ?? null, body.reviewer ?? null, id],
+  );
+  if (!rows.length) return c.json({ detail: "Not found" }, 404);
+  return c.json({ ...rows[0], id: Number(rows[0].id) });
+});
+
+app.get("/api/admin/authors/", async (c) => {
+  const user = await requireAuth(c.req.header("Authorization"));
+  if (!user) return c.json({ detail: "Unauthorized" }, 401);
+  const { rows } = await pool.query(`SELECT id, user_id AS user, name, organisation, email, role FROM trails_author ORDER BY id`);
+  return c.json(rows.map((r) => ({ ...r, id: Number(r.id), user: Number(r.user) })));
+});
+
+// ---- 7. Neon Object Storage (S3-compatible) ----
 app.get("/api/storage/list", async (c) => {
-  const out = await s3.send(new ListObjectsV2Command({ Bucket: BUCKET, MaxKeys: 50 }));
+  const out = await s3.send(new ListObjectsV2Command({ Bucket: BUCKET, MaxKeys: 100 }));
   return c.json({
     bucket: BUCKET,
     objects: (out.Contents || []).map((o) => ({
@@ -333,7 +607,7 @@ app.get("/api/storage/presign", async (c) => {
   return c.json({ bucket: BUCKET, key, presignedUrl: url });
 });
 
-// ---- 6. Neon AI Gateway ----
+// ---- 8. Neon AI Gateway ----
 app.get("/api/ai/models", async (c) => {
   const base = process.env.NEON_AI_GATEWAY_BASE_URL;
   const token = process.env.NEON_AI_GATEWAY_TOKEN;
@@ -373,7 +647,7 @@ app.post("/api/ai/ask", async (c) => {
   return c.json(data, res.status as 200);
 });
 
-// ---- 7. Neon Realtime (sealed live SQL query) ----
+// ---- 9. Neon Realtime (sealed live SQL query) ----
 app.post("/api/realtime/trails", async (c) => {
   if (!realtime) return c.json({ detail: "Realtime not configured" }, 500);
   const sealed = await realtime.seal({

@@ -2,11 +2,15 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
     {
-      "source": "/api/:path*",
-      "destination": "https://br-lucky-mode-brqk7su3-api.compute.c-6.ap-southeast-1.aws.neon.tech/api/:path*"
+      "source": "/api/(.*)",
+      "destination": "https://br-lucky-mode-brqk7su3-api.compute.c-6.ap-southeast-1.aws.neon.tech/api/$1"
     },
     {
-      "source": "/((?!api/|assets/|icons/|sw\\.js|workbox-.*\\.js|manifest\\.webmanifest).*)",
+      "source": "/media/(.*)",
+      "destination": "https://br-lucky-mode-brqk7su3-api.compute.c-6.ap-southeast-1.aws.neon.tech/media/$1"
+    },
+    {
+      "source": "/((?!api/|media/|assets/|icons/|sw\\.js|workbox-.*\\.js|manifest\\.webmanifest).*)",
       "destination": "/index.html"
     }
   ]
