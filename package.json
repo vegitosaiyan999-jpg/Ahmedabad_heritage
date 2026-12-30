@@ -1,0 +1,21 @@
+{
+  "name": "ahmedabad-heritage",
+  "private": true,
+  "scripts": {
+    "build": "npm --prefix frontend run build",
+    "test": "npm --prefix frontend test"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1199.0",
+    "@aws-sdk/s3-request-presigner": "^3.1199.0",
+    "@neon/config": "^1.20.2",
+    "@neon/env": "^2.2.3",
+    "@neon/functions": "^0.12.2",
+    "@neon/realtime": "^0.3.1",
+    "hono": "^4.13.28",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.23.1"
+  }
+}
