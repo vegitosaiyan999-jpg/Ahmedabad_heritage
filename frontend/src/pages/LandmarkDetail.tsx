@@ -83,7 +83,7 @@ export default function LandmarkDetail() {
       <section className="walk-section">
         <h3>{t("audioNarration")}</h3>
         <AudioPlayer
-          en={{ url: landmark.narration_audio_en_url, duration_sec: null, source: "synthetic_placeholder" }}
+          en={{ url: landmark.narration_audio_en_url, duration_sec: null, source: "human_recorded" }}
           gu={{ url: landmark.narration_audio_gu_url, duration_sec: null, source: "synthetic_placeholder" }}
         />
         <details className="mt-2">
